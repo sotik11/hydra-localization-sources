@@ -5,6 +5,87 @@
   "siteUrl": "https://www.calypsoceviri.com",
   "localizations": [
     {
+      "title": "Assassin's Creed 3 Remastered",
+      "studio": "Calypso Çeviri",
+      "studioUrl": "https://www.calypsoceviri.com",
+      "language": "Türkçe",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": "1",
+      "updatedAt": "29.11.2026",
+      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/assassins-creed-3-remastered-turkce-yama-indir",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"AC3_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
+      "authorsHtml": "<p>VolkTyson, Sweaty</p>",
+      "size": null,
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Calypso Çeviri",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_325022d7842342418529d8d1ddc9a14a.zip?dn=Assassins%2520Creed%25203%2520Remastered%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "kind": "direct"
+        }
+      ],
+      "steamAppId": "911400"
+    },
+    {
+      "title": "Assassin's Creed Revelations",
+      "studio": "Calypso Çeviri",
+      "studioUrl": "https://www.calypsoceviri.com",
+      "language": "Türkçe",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": "1",
+      "updatedAt": "18.11.2026",
+      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/assassins-creed-revelations-turkce-yama-indir",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"ACR_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
+      "authorsHtml": "<p>VolkTyson, Sweaty</p>",
+      "size": "11.8 MB",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Calypso Çeviri",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_de773ef3272c45b7bef4be614ff84b6d.zip?dn=Assassins%2520Creed%2520Revelations%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "kind": "direct"
+        }
+      ],
+      "steamAppId": "201870"
+    },
+    {
+      "title": "Assassin's Creed Brotherhood",
+      "studio": "Calypso Çeviri",
+      "studioUrl": "https://www.calypsoceviri.com",
+      "language": "Türkçe",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": "1",
+      "updatedAt": "15.11.2026",
+      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/assassins-creed-brotherhood-turkce-yama-indir",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"ACBH_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
+      "authorsHtml": "<p>VolkTyson, Sweaty</p>",
+      "size": "9.76 MB",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Calypso Çeviri",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_23e61d5df6744a29b82fb1f9e76374c1.zip?dn=Assassins%2520Creed%2520Brotherhood%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "kind": "direct"
+        }
+      ],
+      "steamAppId": "48190"
+    },
+    {
       "title": "Assassin's Creed 2",
       "studio": "Calypso Çeviri",
       "studioUrl": "https://www.calypsoceviri.com",
@@ -95,17 +176,17 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "1",
-      "updatedAt": "10.11.2026",
+      "version": "2",
+      "updatedAt": "26.11.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/dreadmoor-turkce-yama-indir",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"Dreadmoor_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
       "authorsHtml": "<p>VolkTyson</p>",
-      "size": "37.7 MB",
+      "size": "37.8 MB",
       "inDevelopment": false,
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_88acd5875c3b4ef4b503671da196f4d9.zip?dn=Dreadmoor%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_485990618f9a496eb527c0b8f801521b.zip?dn=Dreadmoor%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V2.zip",
           "kind": "direct"
         }
       ],
@@ -311,8 +392,8 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "2",
-      "updatedAt": "21.10.2026",
+      "version": "3",
+      "updatedAt": "25.11.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/dressmaker-turkce-yama-indir",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosyalarını doğrulamanız gerekiyor.</div>",
       "authorsHtml": "<p>VolkTyson</p>",
@@ -321,7 +402,7 @@
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_62c51f0077024f3ca5b9900ae473dddf.zip?dn=Dressmaker%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V2.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_d3da777e542c4eb8b9ae5805eba06e28.zip?dn=Dressmaker%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V3.zip",
           "kind": "direct"
         }
       ],
@@ -864,7 +945,7 @@
           "kind": "direct"
         }
       ],
-      "steamAppId": "2004680"
+      "steamAppId": "3559900"
     },
     {
       "title": "LEGO Batman Legacy of the Dark Knight",
@@ -1201,17 +1282,17 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "6",
-      "updatedAt": "29.08.2026",
+      "version": "7",
+      "updatedAt": "25.11.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/paralives-turkce-yama-indir",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atın. Yamayı kurmadan önce oyunu açmanız ve oyunun Dil ayarlarından \"Deutsch\" seçeneğini seçmeniz gerekiyor. Ardından oyunu kapatın ve Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak için oyunun dosyalarını doğrulamanız gerekiyor.</div>",
       "authorsHtml": "<p>VolkTyson, Indra</p>",
-      "size": "8.60 MB",
+      "size": "3.41 MB",
       "inDevelopment": false,
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_dde7e4fca94447d2b38b067ff893031b.zip?dn=Paralives%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V6.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_7c107aed2c3344d19a9f0a24c5bae3fb.zip?dn=Paralives%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V7.zip",
           "kind": "direct"
         }
       ],
@@ -3517,17 +3598,17 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "6",
-      "updatedAt": "03.11.2026",
+      "version": "7",
+      "updatedAt": "22.11.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/escape-from-duckov-t%C3%BCrk%C3%A7e-yama",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak için oyunun dosyalarını doğrulamanız gerekiyor.</div>",
       "authorsHtml": "<p>VolkTyson</p>",
-      "size": "4.29 MB",
+      "size": "4.48 MB",
       "inDevelopment": false,
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_e863844dc3c34dabacd5723713121301.zip?dn=Escape%2520From%2520Duckov%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V6.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_efd53351a5394f4496f048e81d247a66.zip?dn=Escape%2520From%2520Duckov%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V7.zip",
           "kind": "direct"
         }
       ],
@@ -3800,8 +3881,7 @@
           "url": "https://www.calypsoceviri.com/_files/archives/7d262d_6ed3449c157a4ba0913edec26f44a845.rar?dn=Hue%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.rar",
           "kind": "direct"
         }
-      ],
-      "steamAppId": "383270"
+      ]
     },
     {
       "title": "Ninja Gaiden: Ragebound",
@@ -6322,17 +6402,17 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "4",
-      "updatedAt": "23.06.2026",
+      "version": "5",
+      "updatedAt": "22.11.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/lightyear-frontier-turkce-yama-indir",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz.<br><br>Yamayı kaldırmak için dosya konumundaki Lightyear_YamaKaldir.exe den yamayı kaldırabilirsiniz.</div>",
       "authorsHtml": "<p>VolkTyson, Indra</p>",
-      "size": "2.33 MB",
+      "size": "3.35 MB",
       "inDevelopment": false,
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_1171d7839fe44fee825f22afb75a1ad1.rar?dn=Lightyear%2520Frontier%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V4.rar",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_f82d6e9a7c9346938acc8045fd7b4f52.zip?dn=Lightyear%2520Frontier%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V5.zip",
           "kind": "direct"
         }
       ],
@@ -7010,7 +7090,7 @@
           "kind": "direct"
         }
       ],
-      "steamAppId": "3015350"
+      "steamAppId": "3714400"
     },
     {
       "title": "Darksiders Genesis",
