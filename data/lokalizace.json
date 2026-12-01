@@ -5,6 +5,28 @@
   "siteUrl": "https://lokalizace.net",
   "localizations": [
     {
+      "title": "Commandos: Behind Enemy Line",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/commandos-behind-enemy-line",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/commandos-behind-enemy-line",
+      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0</strong></p><p>Vytvořeno a testováno na Steam verzi.<br>Co je součástí lokalizace:</p><ul><li><p>Doplnění fontů, aby se správně zobrazovala diakritika</p></li><li><p>Kompletní překlad všech textů</p></li><li><p>Upscaling videí z 320x240 na 640x480 (víc hra nezvládla), takže jsou méně rozmazané a kvalitnější než originál.</p></li><li><p>Vytvoření titulek pro všech 20 videí</p></li><li><p>Doplněk pro zobrazování titulků během Taktického briefingu</p></li></ul><p></p></div>",
+      "authorsHtml": "<p>RetroGameplay_CZ</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "6800"
+    },
+    {
       "title": "Motorcycle For Sale Simulator",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/motorcycle-for-sale-simulator-1",
@@ -63,7 +85,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/age-of-the-ring",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 10.0.2</strong></p><p>Česká lokalizace byla laděna na verzi 10.0.2 ale měla by být funkční i na budoucích verzí a je funkční pouze v Singleplayeru.</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 10.0.2 v.2</strong></p><p>Česká lokalizace byla laděna na verzi 10.0.2 ale měla by být funkční i na budoucích verzí a je funkční pouze v Singleplayeru.</p><p><span style=\"font-size: 16px; color: rgb(34, 197, 94)\">Co je součástí lokalizace:<br>- Všechny textové překlady - </span><span style=\"color: rgb(34, 197, 94)\">22 640 textových položek</span><span style=\"font-size: 16px; color: rgb(34, 197, 94)\"><br>- Titulky ve filmových scénách - 759 filmových titulků pro 91 videí<br>- Titulky během herních rozhovorů - 2295 přeložených záznamů</span></p><p>Může se stát, že se někde titulky nezobrazí a budu to muset dohledat při testování ve hře. Drtivá většina titulků se bude zobrazovat<br><span style=\"color: rgb(59, 130, 246)\">Doporučuji odinstalovat starou verzi češtiny před použití této novější verze.</span></p><p><strong>Nová verze 10.0.2</strong></p><p>Česká lokalizace byla laděna na verzi 10.0.2 ale měla by být funkční i na budoucích verzí a je funkční pouze v Singleplayeru.</p><p></p><p>Další testování ukázalo nedostatky, které budu dodělávat:</p><p><span style=\"color: rgb(34, 197, 94)\"><strong>1&nbsp;025 </strong>S titulkovou vazbou 47,0 % - Titulky, které mají text ve hře</span></p><p><span style=\"color: rgb(234, 179, 8)\"><strong>6 </strong>Vyžaduje kontrolu 0,3 % </span></p><p><span style=\"color: rgb(239, 68, 68)\"><strong>1&nbsp;149 </strong>Bez nalezené vazby 52,7 % - Titulky které nemají text ve hře</span></p><p><span>Takže sakum prdum chybí cca 53% titulků. Až to budu mít připravené, zveřejním novou verzi.</span></p></div>",
       "authorsHtml": "<p>RetroGameplay_CZ</p>",
       "size": null,
       "inDevelopment": true,
@@ -194,7 +216,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/used-cars-simulator-1",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0.2</strong></p><p>=== NOVINKY A OPRAVY VO VERZII 1.0.2 (CZ) ===</p><p>- Opraveny překlady položek v obchodě a garáži (např. Pouliční reputace, Staré vraky, Kapoty, Okna, Vylepšení, Nabídnout auto, Zveřejnit inzerát).</p><p>- Opraveno označení směru dílů (Pravý místo chybného Právní) a akcí u odtahovky (Zaháknout) a postele (Spát).</p><p>- Opraveny ořezané a překrývající se texty u vylepšování firmy a autobusové zastávky (Bez zastávky, Vlastní zastávka, Vylepšete svou firmu).</p><p>- Opraveny herní pojmy a názvy vylepšení (Tlakové mytí, Zařízená předsíň).</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>Velká revize a oprava více než 60 nepřesných překladů v herních textech, menu a úvodním tutoriálu na základě testování přímo ve hře. Pokud narazíte na další chyby v pozdějších částech hry, neváhejte je nahlásit přes tlačítko na stránce!</p><p></p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.3</strong></p><p>=== NOVINKY A OPRAVY VE VERZI 1.0.3 (CZ) ===</p><p>- Opraveny systémové značky [HP], [PERCENT] a [COUNT] při vyjednávání a inspekci aut (opět se správně zobrazuje výkon motoru, procento paliva a počet chybějících dílů).</p><p>- Opraveny názvy v garáži, při inspekci a ovládání odtahovky (Karoserie, Stav dílu, Levý blinkr, Vysunout rampu, Povolit lano, Přitáhnout, Vyříznout, Nastartovat nakrátko, Kopat, SPZ (Pravá), Platná).</p><p>- Opraveny názvy na mapě světa, v inventáři a v deníku úkolů (Aktuální úkol, Bod trasy, Cedule na prodej, Zlodějský obchod, V inventáři, Zátěž, Doručení, Nový záznam v deníku, Otevřít deník úkolů).</p><p>- Opraveny dialogy postav (opraveno míchání vykání a tykání u starosty a Daniela, přirozenější repliky u Mercedes) a uvítací nápis Vítejte v.</p><p>- Upraven instalátor (při ručním výběru složky hry už nevytváří podsložku navíc).</p><p></p><p></p><p><strong>Nová verze 1.0.2</strong></p><p>=== NOVINKY A OPRAVY VO VERZII 1.0.2 (CZ) ===</p><p>- Opraveny překlady položek v obchodě a garáži (např. Pouliční reputace, Staré vraky, Kapoty, Okna, Vylepšení, Nabídnout auto, Zveřejnit inzerát).</p><p>- Opraveno označení směru dílů (Pravý místo chybného Právní) a akcí u odtahovky (Zaháknout) a postele (Spát).</p><p>- Opraveny ořezané a překrývající se texty u vylepšování firmy a autobusové zastávky (Bez zastávky, Vlastní zastávka, Vylepšete svou firmu).</p><p>- Opraveny herní pojmy a názvy vylepšení (Tlakové mytí, Zařízená předsíň).</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>Velká revize a oprava více než 60 nepřesných překladů v herních textech, menu a úvodním tutoriálu na základě testování přímo ve hře. Pokud narazíte na další chyby v pozdějších částech hry, neváhejte je nahlásit přes tlačítko na stránce!</p><p></p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
       "authorsHtml": "<p>LcBu Gaming</p>",
       "size": null,
       "inDevelopment": true,
@@ -238,7 +260,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/used-cars-simulator",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0.2</strong></p><p>=== NOVINKY A OPRAVY VO VERZII 1.0.2 (SK) ===</p><p>- Opravené zobrazenie dátumu a času v úlohách ([DAY] a [TIME]).</p><p>- Opravené zobrazenie klávesu [J] pri otváraní denníka úloh (namiesto [VSTUP]).</p><p>- Prepracované názvy v nastaveniach pre lepšiu zrozumiteľnosť (napr. Potreby postavy, Zapnuté/Vypnuté, Profil, Pravá smerovka, Močenie).</p><p>- Opravené názvy v obchode a garáži (napr. Úložisko, Záťaž, V inventári, Kapoty, Okná, Moje objednávky, Vylepšiť, Obchod s autodvihákmi).</p><p>- Opravené orezané a prekrývajúce sa texty pri vylepšovaní firmy a autobusovej zastávke (Bez zastávky, Vlastná zastávka, Vylepšite svoju firmu).</p><p>- Opravené herné pojmy a dialógy (Časovky, Pouličná reputácia, Staré vraky, Tlakové umývanie, Autožiarovka, správne rody v rozhovoroch).</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>Opravené viaceré nepresné preklady v herných textoch a menu a vykonané drobné úpravy priamo na základe testovania v hre.</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.3</strong></p><p>=== NOVINKY A OPRAVY VO VERZII 1.0.3 (SK) ===</p><p>- Opravené systémové značky [HP], [PERCENT] a [COUNT] pri vyjednávaní a kontrole áut (opäť sa správne zobrazuje výkon motora, percento paliva a počet chýbajúcich dielov).</p><p>- Opravené názvy v garáži, pri inspekcii a ovládaní odťahovky (Karoséria, Stav dielu, Ľavá smerovka, Vysunúť rampu, Povoliť lano, Pritiahnuť, Vyrezať, Naštartovať nakrátko, Kopať, ŠPZ (Pravá), Platná).</p><p>- Opravené názvy na mape sveta a v denníku úloh (Aktuálna úloha, Bod trasy, Tabuľa na predaj, Zlodejský obchod, Nový záznam v denníku, Otvoriť denník úloh).</p><p>- Opravené dialógy postáv (opravené miešanie vykania a tykania pri starostovi a Danielovi, prirodzenejšie repliky u Mercedes) a uvítací nápis Vitajte v.</p><p>- Upravený inštalátor (pri ručnom výbere priečinka hry už nevytvára podpriečinok navyše).</p><p></p><p><strong>Nová verze 1.0.2</strong></p><p>=== NOVINKY A OPRAVY VO VERZII 1.0.2 (SK) ===</p><p>- Opravené zobrazenie dátumu a času v úlohách ([DAY] a [TIME]).</p><p>- Opravené zobrazenie klávesu [J] pri otváraní denníka úloh (namiesto [VSTUP]).</p><p>- Prepracované názvy v nastaveniach pre lepšiu zrozumiteľnosť (napr. Potreby postavy, Zapnuté/Vypnuté, Profil, Pravá smerovka, Močenie).</p><p>- Opravené názvy v obchode a garáži (napr. Úložisko, Záťaž, V inventári, Kapoty, Okná, Moje objednávky, Vylepšiť, Obchod s autodvihákmi).</p><p>- Opravené orezané a prekrývajúce sa texty pri vylepšovaní firmy a autobusovej zastávke (Bez zastávky, Vlastná zastávka, Vylepšite svoju firmu).</p><p>- Opravené herné pojmy a dialógy (Časovky, Pouličná reputácia, Staré vraky, Tlakové umývanie, Autožiarovka, správne rody v rozhovoroch).</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>Opravené viaceré nepresné preklady v herných textoch a menu a vykonané drobné úpravy priamo na základe testovania v hre.</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
       "authorsHtml": "<p>LcBu Gaming</p>",
       "size": null,
       "inDevelopment": true,
@@ -267,6 +289,28 @@
       "mirrors": []
     },
     {
+      "title": "Samson",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/samson",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/samson",
+      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.0</strong></p><ul><li><p>kompletní verze</p></li><li><p>hra je nedotažená, proto byl test extémně složitý</p></li></ul><p></p></div>",
+      "authorsHtml": "<p>Lokalizace.Net</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "3634520"
+    },
+    {
       "title": "Suzy Says!",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/suzy-says",
@@ -285,7 +329,8 @@
       "authorsHtml": "<p>DickzillaTranslator</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "5668510"
     },
     {
       "title": "The Mystery of Oak Island Demo",
@@ -10544,7 +10589,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "961620"
+      "steamAppId": "2252960"
     },
     {
       "title": "Spirit of the North",
@@ -12145,7 +12190,7 @@
       "steamAppId": "2331330"
     },
     {
-      "title": "Thief Gold",
+      "title": "Thief Gold Tfix 1.27/1.29",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/thief-gold",
       "language": "Čeština",
@@ -12159,12 +12204,11 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/thief-gold",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
+      "changelogHtml": "<div><p><strong>Nová verze 1.29</strong></p><p>Kompletný remaster překladu pro hru s TFixem 1.27f nebo 1.29 dle vlastní volby. TFix je součástí instalátoru. Viz galerie a videoukázky pro zhodnocení úrovně kvality. Rozbalte archiv, spusťte instalátor a řiďte se pokyny. Funguje na všechny verze.</p></div>",
       "authorsHtml": "<p>miracle.flame</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "239160"
+      "mirrors": []
     },
     {
       "title": "The Almost Gone",
@@ -14153,7 +14197,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1505430"
+      "steamAppId": "212410"
     },
     {
       "title": "Stellaris",
@@ -16733,6 +16777,28 @@
       "steamAppId": "2369390"
     },
     {
+      "title": "Call of Duty Modern Warfare 4",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/call-of-duty-modern-warfare-4",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/call-of-duty-modern-warfare-4",
+      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
+      "changelogHtml": null,
+      "authorsHtml": "<p>PERTIM</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "4435490"
+    },
+    {
       "title": "Bloodborn",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/bloodborn",
@@ -16970,28 +17036,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "1175830"
-    },
-    {
-      "title": "Samson",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/samson",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/samson",
-      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>Lokalizace.Net</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3634520"
     },
     {
       "title": "Recreating Hell : Rebooting",
