@@ -5,6 +5,33 @@
   "siteUrl": "https://www.calypsoceviri.com",
   "localizations": [
     {
+      "title": "Everspace 2",
+      "studio": "Calypso Çeviri",
+      "studioUrl": "https://www.calypsoceviri.com",
+      "language": "Türkçe",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": "1",
+      "updatedAt": "02.12.2026",
+      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/everspace-2-turkce-yama-indir",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"Everspace2_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
+      "authorsHtml": "<p>VolkTyson, Harmonic</p>",
+      "size": "5.13 MB",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Calypso Çeviri",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_5abb64da4b7c4d1ba8ede5a45ab49d69.zip?dn=Everspace%25202%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "kind": "direct"
+        }
+      ],
+      "steamAppId": "1128920"
+    },
+    {
       "title": "Assassin's Creed Liberation HD",
       "studio": "Calypso Çeviri",
       "studioUrl": "https://www.calypsoceviri.com",
@@ -3908,8 +3935,7 @@
           "url": "https://www.calypsoceviri.com/_files/archives/7d262d_6ed3449c157a4ba0913edec26f44a845.rar?dn=Hue%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.rar",
           "kind": "direct"
         }
-      ],
-      "steamAppId": "383270"
+      ]
     },
     {
       "title": "Ninja Gaiden: Ragebound",
