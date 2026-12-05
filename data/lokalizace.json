@@ -41,7 +41,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/motorcycle-for-sale-simulator-1",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0.1</strong></p><p>• Opravený názov schopnosti (Lakovanie motoriek) a názov regálu v obchode (Regál)</p><p>• Drobné textové úpravy pre jednotnosť prekladu</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.2</strong></p><p>Novinka vo verzii 1.0.2: Zvýšená stabilita a kompatibilita hry (odstránený zásah do herných skriptov), opravené skloňovanie a názvy (motorky namiesto bicyklov, šprinty namiesto drag racingu, medaily, klávesy, zahrievacie preteky, popisky v tablete pri predaji, telefonát) a doprekladané zvyšné turecké hlášky.</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>• Opravený názov schopnosti (Lakovanie motoriek) a názov regálu v obchode (Regál)</p><p>• Drobné textové úpravy pre jednotnosť prekladu</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
       "authorsHtml": "<p>LcBu Gaming</p>",
       "size": null,
       "inDevelopment": true,
@@ -63,7 +63,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/motorcycle-for-sale-simulator",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0.1</strong></p><p>• Opraveny názvy položek v obchodě (Boty místo Manžety, Stůl L / S místo Tabulka L / S, Regál místo Stojan na motorky)</p><p>• Upraveny popisky v tabletu při inzerci (Není na prodej, Vložit do prodeje)</p><p>• Opraven rod v úvodním dialogu a popis dovednosti (myčka motorek)</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.2</strong></p><p>Novinka ve verzi 1.0.2: Zvýšena stabilita a kompatibilita hry (odstraněn zásah do herních skriptů), opraveno skloňování a názvy (motorky místo kol, sprinty místo drag racingu, medaile, klávesy, zahřívací závod, popisky v tabletu při prodeji, splátka v bance) a dopřeloženy zbývající turecké hlášky.</p><p></p><p><strong>Nová verze 1.0.1</strong></p><p>• Opraveny názvy položek v obchodě (Boty místo Manžety, Stůl L / S místo Tabulka L / S, Regál místo Stojan na motorky)</p><p>• Upraveny popisky v tabletu při inzerci (Není na prodej, Vložit do prodeje)</p><p>• Opraven rod v úvodním dialogu a popis dovednosti (myčka motorek)</p><p></p><p>Nahrána nová verze překladu: 1.0.0</p></div>",
       "authorsHtml": "<p>LcBu Gaming</p>",
       "size": null,
       "inDevelopment": true,
@@ -14104,7 +14104,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/survival-fountain-of-youth",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
+      "changelogHtml": "<div><p><strong>Nová verze 1.08</strong></p><p>Aktualizace překladu na verzi 1842</p></div>",
       "authorsHtml": "<p>Lukyn92</p>",
       "size": null,
       "inDevelopment": true,
@@ -15575,7 +15575,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2818420"
     },
     {
       "title": "Normality",
@@ -15618,7 +15619,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "345390"
     },
     {
       "title": "Memoranda",
@@ -15791,7 +15793,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "255280"
     },
     {
       "title": "Moebius: Empire Rising",
@@ -15834,7 +15837,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "202170"
     },
     {
       "title": "Evil Within 2",
@@ -16008,7 +16012,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "719040"
     },
     {
       "title": "Deponia The Complete Journey",
@@ -16051,7 +16056,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "421050"
     },
     {
       "title": "Goodbye Deponia",
@@ -16094,7 +16100,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "220740"
     },
     {
       "title": "Captain Morgane and the Golden Turtle",
@@ -16159,7 +16166,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "368370"
     },
     {
       "title": "Dead mountaineer's hotel",
@@ -16245,8 +16253,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "952060"
+      "mirrors": []
     },
     {
       "title": "Wasteland 2 (Directors Cut)",
@@ -16374,8 +16381,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "279560"
+      "mirrors": []
     },
     {
       "title": "Dracula 5: The Blood Legacy",
@@ -16438,8 +16444,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "18480"
+      "mirrors": []
     },
     {
       "title": "The Rockin' Dead",
@@ -16567,8 +16572,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1088850"
+      "mirrors": []
     },
     {
       "title": "Dead Space 1 (2023)",
@@ -16631,8 +16635,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1544020"
+      "mirrors": []
     },
     {
       "title": "Resident Evil 4 (Remake)",
@@ -16763,8 +16766,49 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2369390"
+      "mirrors": []
+    },
+    {
+      "title": "Monster Hunter Wilds",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/monster-hunter-wilds",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/monster-hunter-wilds",
+      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
+      "changelogHtml": null,
+      "authorsHtml": "<p>Lokalizace.Net</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": []
+    },
+    {
+      "title": "Crowns and Pawns: Kingdom of Deceit",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/crowns-and-pawns-kingdom-of-deceit",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/crowns-and-pawns-kingdom-of-deceit",
+      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
+      "changelogHtml": null,
+      "authorsHtml": "<p>ADV Dream</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": []
     },
     {
       "title": "Bloodborn",
@@ -16806,8 +16850,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "243470"
+      "mirrors": []
     },
     {
       "title": "Assassin's Creed Black Flag Resynced",
@@ -16914,8 +16957,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "384910"
+      "mirrors": []
     },
     {
       "title": "Sword Art Online Re: Hollow Fragment",
@@ -16958,8 +17000,7 @@
       "authorsHtml": "<p>HAVELU Translation</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1118240"
+      "mirrors": []
     },
     {
       "title": "The Legend of Zelda: Ocarina of Time (2026 remaster)",
@@ -17005,28 +17046,6 @@
       "mirrors": []
     },
     {
-      "title": "Avatar Legends: The Fighting Game",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/avatar-legends-the-fighting-game",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/avatar-legends-the-fighting-game",
-      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>PERTIM</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2424420"
-    },
-    {
       "title": "Stasis",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/stasis",
@@ -17067,7 +17086,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "209000"
+      "steamAppId": "267490"
     },
     {
       "title": "Dino Crisis 2 (CZ TITULKY)",
@@ -17110,8 +17129,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "4249130"
+      "mirrors": []
     },
     {
       "title": "Final Fantasy II PR",
@@ -17132,8 +17150,7 @@
       "authorsHtml": "<p>Starsoul</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1173780"
+      "mirrors": []
     },
     {
       "title": "Clive Barker's Hellraiser: Revival",
@@ -17176,8 +17193,7 @@
       "authorsHtml": "<p>Itenko14s Team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "5508340"
+      "mirrors": []
     },
     {
       "title": "Silver Pines",
@@ -17198,7 +17214,8 @@
       "authorsHtml": "<p>miracle.flame</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2333000"
     },
     {
       "title": "Resident Evil Code Veronica X (2000) CZ TITULKY",
@@ -17240,8 +17257,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "436780"
+      "mirrors": []
     },
     {
       "title": "BLOODMONEY: REQUIEM",
@@ -17327,8 +17343,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1712830"
+      "mirrors": []
     },
     {
       "title": "Assassin's Creed II - Titulky & Dabing",
@@ -17413,8 +17428,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2287520"
+      "mirrors": []
     },
     {
       "title": "Crash Bandicoot N. Sane Trilogy",
@@ -17435,7 +17449,8 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "731490"
     },
     {
       "title": "Five Nights at Freddy's 2",
@@ -17456,8 +17471,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "332800"
+      "mirrors": []
     },
     {
       "title": "Garten of Banban 2",
@@ -17478,8 +17492,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2262770"
+      "mirrors": []
     },
     {
       "title": "Fable (2027)",
@@ -17521,8 +17534,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3859630"
+      "mirrors": []
     },
     {
       "title": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Vol.2",
@@ -17543,8 +17555,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2492670"
+      "mirrors": []
     },
     {
       "title": "Luto",
@@ -17565,8 +17576,7 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1729740"
+      "mirrors": []
     },
     {
       "title": "Bye Sweet Carole",
@@ -17630,7 +17640,8 @@
       "authorsHtml": "<p>Sumilek86</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2807960"
     },
     {
       "title": "3 Minutes to Midnight",
@@ -17651,8 +17662,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3209810"
+      "mirrors": []
     },
     {
       "title": "Atomfall",
@@ -17673,8 +17683,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "801800"
+      "mirrors": []
     },
     {
       "title": "FF7 Rebirth Demo PC & XBOX",
@@ -17803,7 +17812,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1924720"
+      "steamAppId": "2059250"
     },
     {
       "title": "Deltarune",
@@ -17824,8 +17833,7 @@
       "authorsHtml": "<p>LowFanProject</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1671210"
+      "mirrors": []
     },
     {
       "title": "Trivia Murder Party 3",
@@ -17889,8 +17897,7 @@
       "authorsHtml": "<p>Lukyn92</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1304930"
+      "mirrors": []
     },
     {
       "title": "Emily Is Away",
@@ -17932,8 +17939,7 @@
       "authorsHtml": "<p>Tým Překladu Deltarune</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1671210"
+      "mirrors": []
     },
     {
       "title": "Pathfinder - Wrath of the Righteous",
@@ -18018,8 +18024,7 @@
       "authorsHtml": "<p>Spid3rCZ</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2807150"
+      "mirrors": []
     },
     {
       "title": "Final Fantasy XVI",
