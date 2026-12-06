@@ -19,7 +19,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/commandos-behind-enemy-line",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0</strong></p><p>Vytvořeno a testováno na Steam verzi.<br>Co je součástí lokalizace:</p><ul><li><p>Doplnění fontů, aby se správně zobrazovala diakritika</p></li><li><p>Kompletní překlad všech textů</p></li><li><p>Upscaling videí z 320x240 na 640x480 (víc hra nezvládla), takže jsou méně rozmazané a kvalitnější než originál.</p></li><li><p>Vytvoření titulek pro všech 20 videí</p></li><li><p>Doplněk pro zobrazování titulků během Taktického briefingu</p></li></ul><p></p></div>",
+      "changelogHtml": "<div><p>Tato verze instalátoru obsahuje dvě verze, mezi kterými si můžete zvolit:</p><ol><li><p><span style=\"color: rgb(59, 130, 246)\"><strong>Verze v původním anglickém znění + titulky do cinematics, taktického briefingu a briefingu před misí.</strong></span><br><span style=\"color: rgb(59, 130, 246)\">Neobsahuje český dabing, pouze titulky</span></p></li><li><p><span style=\"color: rgb(34, 197, 94)\"><strong>Verze s dabovanými briefingy před misí, taktické briefingy + titulky do cinematics</strong></span><br><span style=\"color: rgb(34, 197, 94)\">Na dabingu se podílela (kvůli zvýšení kvalitě zvuku hlasu) AI a občas má problém s výslovností Ř, když jej obsahuje hodně slov. Každopádně jsem pečlivě vybíral ty nejlepší verze ze 400 skladeb, které jsem z toho mohl dostat. Můj vlastní hlas sloužil jako předloha/inspirace pro AI.</span><br><br>Co je součástí:<br>Doplnění fontů, aby se správně zobrazovala diakritika</p></li></ol><ul><li><p>Kompletní překlad všech textů</p></li><li><p>Upscaling videí z 320x240 na 640x480 (víc hra nezvládla), takže jsou méně rozmazané a kvalitnější než originál.</p></li><li><p>Vytvoření titulek pro všech 20 videí</p></li><li><p>Doplněk pro zobrazování titulků během Taktického briefingu</p></li><li><p>Dabing briefingů před misí a taktický dabing briefingů během mise - dohromady 40</p></li></ul><p></p><p><strong>Nová verze 1.0</strong></p><p>Vytvořeno a testováno na Steam verzi.<br>Co je součástí lokalizace:</p><ul><li><p>Doplnění fontů, aby se správně zobrazovala diakritika</p></li><li><p>Kompletní překlad všech textů</p></li><li><p>Upscaling videí z 320x240 na 640x480 (víc hra nezvládla), takže jsou méně rozmazané a kvalitnější než originál.</p></li><li><p>Vytvoření titulek pro všech 20 videí</p></li><li><p>Doplněk pro zobrazování titulků během Taktického briefingu</p></li></ul><p></p></div>",
       "authorsHtml": "<p>RetroGameplay_CZ</p>",
       "size": null,
       "inDevelopment": true,
@@ -764,7 +764,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "5508340"
+      "steamAppId": "5603910"
     },
     {
       "title": "Grand Theft Auto: Liberty City Stories (PS2 & PSP)",
@@ -786,7 +786,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "5508340"
+      "steamAppId": "5603910"
     },
     {
       "title": "Grand Theft Auto: Vice City Stories (PS2 & PSP)",
@@ -808,7 +808,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "5508340"
+      "steamAppId": "5603910"
     },
     {
       "title": "StarCraft + Brood War (1998)",
@@ -1855,7 +1855,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "5508340"
+      "steamAppId": "5603910"
     },
     {
       "title": "Rayman® Origins",
@@ -3469,7 +3469,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "393360"
+      "steamAppId": "2131630"
     },
     {
       "title": "The Last Door - Collector's Edition",
@@ -3708,8 +3708,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "393360"
+      "mirrors": []
     },
     {
       "title": "Layers of Fear",
@@ -5715,7 +5714,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/hearts-of-iron-4",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.20-Beta</strong></p><p>Jedná se o beta verzi. Tj stare soubory jsou zaktualizovane. 4 nove soubory jsou dosud neprelozene.</p><p>Nahrána nová verze překladu: 1.19.5</p><p>Nahrána nová verze překladu: 1.19.3</p><p>Nahrána nová verze překladu: 1.19.2</p><p><strong>Nová verze 1.19.1</strong></p><p>Kompletní čeština pro verzi 1.19.1</p><p><strong>Nová verze 1.19.1-BETA</strong></p><p>Nejsou přeloženy 3 soubory. Kompletní překlad bude brzy.</p><p>Nahrána nová verze překladu: 1.18.3</p><p>Nahrána nová verze překladu: 1.18.2</p><p>Nahrána nová verze překladu: 1.18.1</p><p><strong>Nová verze 1.18.0</strong></p><p>plná verze překladu </p><p><strong>Nová verze 1.18.0-beta</strong></p><p>Jedna se o beta verzi. Stavající soubory doplněny na aktualní verzi. Z novych chybí přeložit tři soubory. Ty jsou v beta verzi v originale.</p><p><strong>Nová verze 1.17.5</strong></p><p>čeština pro verzi 1.17.5</p><p>Nahrána nová verze překladu: 1.17.4</p><p><strong>Nová verze 1.17.3</strong></p><p>Oprava chyb v překladu</p></div>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.20.1-BETA</strong></p><p>Přeloženo vše krom 1 souboru</p><p><strong>Nová verze 1.20-Beta</strong></p><p>Jedná se o beta verzi. Tj stare soubory jsou zaktualizovane. 4 nove soubory jsou dosud neprelozene.</p><p>Nahrána nová verze překladu: 1.19.5</p><p>Nahrána nová verze překladu: 1.19.3</p><p>Nahrána nová verze překladu: 1.19.2</p><p><strong>Nová verze 1.19.1</strong></p><p>Kompletní čeština pro verzi 1.19.1</p><p><strong>Nová verze 1.19.1-BETA</strong></p><p>Nejsou přeloženy 3 soubory. Kompletní překlad bude brzy.</p><p>Nahrána nová verze překladu: 1.18.3</p><p>Nahrána nová verze překladu: 1.18.2</p><p>Nahrána nová verze překladu: 1.18.1</p><p><strong>Nová verze 1.18.0</strong></p><p>plná verze překladu </p><p><strong>Nová verze 1.18.0-beta</strong></p><p>Jedna se o beta verzi. Stavající soubory doplněny na aktualní verzi. Z novych chybí přeložit tři soubory. Ty jsou v beta verzi v originale.</p><p><strong>Nová verze 1.17.5</strong></p><p>čeština pro verzi 1.17.5</p><p>Nahrána nová verze překladu: 1.17.4</p><p><strong>Nová verze 1.17.3</strong></p><p>Oprava chyb v překladu</p></div>",
       "authorsHtml": "<p>Paradox češtiny</p>",
       "size": null,
       "inDevelopment": true,
@@ -12401,7 +12400,7 @@
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/cooking-simulator",
       "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 7.4.1-bezinstalacni</strong></p><p>1. Obsah archivu nakopíruj do C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\CookingSimulator</p><p>2. Spusť Patch.bat</p>Nahrána nová verze překladu: 7.4.1</div>",
+      "changelogHtml": "<div>Nahrána nová verze překladu: 7.7.0</div>",
       "authorsHtml": "<p>PrekladyWoytman</p>",
       "size": null,
       "inDevelopment": true,
@@ -16253,7 +16252,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "952060"
     },
     {
       "title": "Wasteland 2 (Directors Cut)",
@@ -16339,7 +16339,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "427290"
     },
     {
       "title": "Resident Evil Village",
@@ -16360,7 +16361,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1196590"
     },
     {
       "title": "Dracula 4 + 5  Special Steam Edition",
@@ -16381,7 +16383,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "279560"
     },
     {
       "title": "Dracula 5: The Blood Legacy",
@@ -16444,7 +16447,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "18480"
     },
     {
       "title": "The Rockin' Dead",
@@ -16572,7 +16576,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1088850"
     },
     {
       "title": "Dead Space 1 (2023)",
@@ -16635,7 +16640,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1544020"
     },
     {
       "title": "Resident Evil 4 (Remake)",
@@ -16766,7 +16772,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2369390"
     },
     {
       "title": "Monster Hunter Wilds",
@@ -16787,7 +16794,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2246340"
     },
     {
       "title": "Crowns and Pawns: Kingdom of Deceit",
@@ -16808,7 +16816,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1125910"
     },
     {
       "title": "Bloodborn",
@@ -16850,7 +16859,8 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2239550"
     },
     {
       "title": "Assassin's Creed Black Flag Resynced",
@@ -16957,7 +16967,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "384910"
     },
     {
       "title": "Sword Art Online Re: Hollow Fragment",
@@ -17000,29 +17011,8 @@
       "authorsHtml": "<p>HAVELU Translation</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
-    },
-    {
-      "title": "The Legend of Zelda: Ocarina of Time (2026 remaster)",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/the-legend-of-zelda-ocarina-of-time-2026-remake",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/the-legend-of-zelda-ocarina-of-time-2026-remake",
-      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>miracle.flame</p>",
-      "size": null,
-      "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1175830"
+      "steamAppId": "1118240"
     },
     {
       "title": "Recreating Hell : Rebooting",
@@ -17064,7 +17054,8 @@
       "authorsHtml": "<p>Starsoul</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "380150"
     },
     {
       "title": "Batman: Arkham Origins Blackgate",
@@ -17086,7 +17077,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "267490"
+      "steamAppId": "209000"
     },
     {
       "title": "Dino Crisis 2 (CZ TITULKY)",
@@ -17111,27 +17102,6 @@
       "steamAppId": "4249140"
     },
     {
-      "title": "Dino Crisis (CZ TITULKY)",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/dino-crisis",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/dino-crisis",
-      "howToInstallHtml": "<p>Stáhněte ZIP soubor a rozbalte ho do složky hry, nebo použijte aplikaci CZManager pro automatickou instalaci češtiny.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>PERTIM</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": []
-    },
-    {
       "title": "Final Fantasy II PR",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/final-fantasy-ii-pr",
@@ -17150,7 +17120,8 @@
       "authorsHtml": "<p>Starsoul</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1173780"
     },
     {
       "title": "Clive Barker's Hellraiser: Revival",
@@ -17193,7 +17164,8 @@
       "authorsHtml": "<p>Itenko14s Team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "5603910"
     },
     {
       "title": "Silver Pines",
@@ -17257,7 +17229,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "436780"
     },
     {
       "title": "BLOODMONEY: REQUIEM",
@@ -17343,7 +17316,8 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1712830"
     },
     {
       "title": "Assassin's Creed II - Titulky & Dabing",
@@ -17407,7 +17381,8 @@
       "authorsHtml": "<p>Sleeping Unicorn Studios</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "105600"
     },
     {
       "title": "Five Nights at Freddy's: Help Wanted 2",
@@ -17428,7 +17403,8 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2287520"
     },
     {
       "title": "Crash Bandicoot N. Sane Trilogy",
@@ -17471,7 +17447,8 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "332800"
     },
     {
       "title": "Garten of Banban 2",
@@ -17492,7 +17469,8 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2262770"
     },
     {
       "title": "Fable (2027)",
@@ -17513,7 +17491,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2769570"
     },
     {
       "title": "METAL GEAR SOLID: Peace Walker - Master Collection Vol.2",
@@ -17534,7 +17513,8 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "3859630"
     },
     {
       "title": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Vol.2",
@@ -17555,7 +17535,8 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2492670"
     },
     {
       "title": "Luto",
@@ -17576,7 +17557,8 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1729740"
     },
     {
       "title": "Bye Sweet Carole",
@@ -17597,7 +17579,8 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2428980"
     },
     {
       "title": "Five Nights at Freddy's: Secret of the Mimic",
@@ -17662,7 +17645,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "3209810"
     },
     {
       "title": "Atomfall",
@@ -17683,7 +17667,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "801800"
     },
     {
       "title": "FF7 Rebirth Demo PC & XBOX",
@@ -17812,7 +17797,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "2059250"
+      "steamAppId": "1924720"
     },
     {
       "title": "Deltarune",
@@ -17833,7 +17818,8 @@
       "authorsHtml": "<p>LowFanProject</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1671210"
     },
     {
       "title": "Trivia Murder Party 3",
@@ -17897,7 +17883,8 @@
       "authorsHtml": "<p>Lukyn92</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1304930"
     },
     {
       "title": "Emily Is Away",
@@ -17918,7 +17905,8 @@
       "authorsHtml": "<p>Mikošek Dubbing</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "417860"
     },
     {
       "title": "Deltarune",
@@ -17939,7 +17927,8 @@
       "authorsHtml": "<p>Tým Překladu Deltarune</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1671210"
     },
     {
       "title": "Pathfinder - Wrath of the Righteous",
@@ -18024,7 +18013,8 @@
       "authorsHtml": "<p>Spid3rCZ</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "2807150"
     },
     {
       "title": "Final Fantasy XVI",
