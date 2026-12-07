@@ -5,6 +5,33 @@
   "siteUrl": "https://kuli.com.ua",
   "localizations": [
     {
+      "steamAppId": "1118240",
+      "title": "Lake",
+      "studio": "КУЛІ",
+      "studioUrl": "https://kuli.com.ua/lake",
+      "language": "Українська",
+      "hasText": true,
+      "hasVoice": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "version": null,
+      "updatedAt": "06.12.2026",
+      "pageUrl": "https://kuli.com.ua/lake",
+      "howToInstallHtml": "<ol><li>Завантаж українізатор за посиланням вище.</li><li>Якщо це інсталятор (.exe) — запусти його; якщо архів — розпакуй.</li><li>Скопіюй файли до теки з грою (за запиту — замінити файли).</li><li>Запусти гру — локалізація має застосуватися. Інколи мову треба вибрати в налаштуваннях гри.</li></ol>",
+      "authorsHtml": "<p>litarry</p>",
+      "size": null,
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/drive/folders/1ZQsdlRvt730JPAcGy88nrf0MTcrhxCUz",
+          "kind": "google",
+          "size": null
+        }
+      ]
+    },
+    {
       "steamAppId": "4259360",
       "title": "Milki Delivery",
       "studio": "КУЛІ",
@@ -10838,7 +10865,7 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "version": null,
-      "updatedAt": "23.11.2025",
+      "updatedAt": "06.12.2026",
       "pageUrl": "https://kuli.com.ua/fallout-new-vegas",
       "howToInstallHtml": "<ol><li>Завантаж українізатор за посиланням вище.</li><li>Якщо це інсталятор (.exe) — запусти його; якщо архів — розпакуй.</li><li>Скопіюй файли до теки з грою (за запиту — замінити файли).</li><li>Запусти гру — локалізація має застосуватися. Інколи мову треба вибрати в налаштуваннях гри.</li></ol>",
       "authorsHtml": "<p>Val-El (aka Ahlendor) та lora8124</p>",
@@ -19438,7 +19465,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1pszVpCJdDzuwehnngwi1aest30tB-xQs/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1pszVpCJdDzuwehnngwi1aest30tB-xQs/view%3Fusp%3Dsharing&q=EgQoS4OZGOTZ2tgGIjBlulVcotSs42OAqnL4V1_uPSPivAX_eOYo0zVcsHGfhSSCuppNC2Ul06o_4l2e8VkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dw39L5lPHTzjI",
           "kind": "google",
           "size": null
         }
@@ -19464,7 +19491,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1pRlvKiEj5nNng6A4TVGJKbS0Yhvlfndw/view?usp=sharing[/url",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1pRlvKiEj5nNng6A4TVGJKbS0Yhvlfndw/view%3Fusp%3Dsharing%5B/url&q=EgQoS4OZGOTZ2tgGIjBHYHgWigrrGbV2Y8g_-6TIAhlMAJ_y-cT_Pp5U4himg7VM3stIwzBsM4sMre0RBAwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2COzfeLoKWMrZUB",
           "kind": "google",
           "size": null
         }
@@ -19624,7 +19651,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1x-UXqMPxdv1x5ctQ-eThj7IDjQX3QlvI/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1x-UXqMPxdv1x5ctQ-eThj7IDjQX3QlvI/view&q=EgQoS4OZGObZ2tgGIjCtl7XKaNRO2xL0Isxp2kTqZGwjcfmK1_PaBU6nF0Xd2J3_5FoP_42AGAzCkfUOCo0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CehNXHvJjdguEB",
           "kind": "google",
           "size": null
         }
@@ -19650,7 +19677,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/10t3yk3a1bBQiHrLWF5nywx4PiWp-2-5a/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/10t3yk3a1bBQiHrLWF5nywx4PiWp-2-5a/view&q=EgQoS4OZGOXZ2tgGIjCtYlUrLe9srIWWSCJTpGksjZel8sE10UIX6f9ToEDTEpt8w8YUbglu7M6f1u0eMLsyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CQ69bMwdT8gkQ",
           "kind": "google",
           "size": null
         }
@@ -19702,7 +19729,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Si_o4oG6nnR060XHML9S3mFQEvYYOJr2/view%3Fusp%3Dsharing&q=EgREmk8dGOmQ1dgGIjC_V3QAUwfPnJVQGELnH39cd_nGiFUr17GLXkooY6rNxFQz-FWTqH-QJ3YWIuA8WDUyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CCzNqDueSguqYB",
+          "url": "https://drive.google.com/file/d/1Si_o4oG6nnR060XHML9S3mFQEvYYOJr2/view?usp=sharing",
           "kind": "google",
           "size": null
         }
@@ -19728,7 +19755,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ds_zP6vbM_qtqzs61_7HtkDQEcYA9C6V/view?usp=share_link",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ds_zP6vbM_qtqzs61_7HtkDQEcYA9C6V/view%3Fusp%3Dshare_link&q=EgQoS4OZGObZ2tgGIjADJcpmpiC-9GGyTmOu1rvRTOqKJUNY_4zwonr6kgtX1soVRUxROU2POF-zXUKnMa8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DgooGKzemdgqwB",
           "kind": "google",
           "size": null
         }
@@ -19807,7 +19834,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1MzTmBXj4lhyn5zeeJm81QaAfLPQTpYR8/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1MzTmBXj4lhyn5zeeJm81QaAfLPQTpYR8/view%3Fusp%3Dsharing&q=EgQoS4OZGObZ2tgGIjB-rWddoKKDyUj2OlGi4fJjgNu03Oxr7Y_yrTPmNnctxhfhjVtjMiWfJXP8aVE3rccyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D_5uv25K7wgGk",
           "kind": "google",
           "size": null
         }
@@ -19915,7 +19942,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1Zl_8Fw1GVkcX-b22OYPPpRfrCVkxAl-E/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Zl_8Fw1GVkcX-b22OYPPpRfrCVkxAl-E/view%3Fusp%3Dsharing&q=EgQoS4OZGOjZ2tgGIjCyBr4dcdf2nSt0IjE6LC724FCsTixGkY_0D3x11JS372YPr819GgLZEIFKupXmuWwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CzguO0_ueorHg",
           "kind": "google",
           "size": null
         }
@@ -19942,7 +19969,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1fyiwt_s1aBaxdgumJD0Ci_VQ3z9OSGAH/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1fyiwt_s1aBaxdgumJD0Ci_VQ3z9OSGAH/view%3Fusp%3Dsharing&q=EgQoS4OZGOjZ2tgGIjDqZ6VJOsKNA_9n7m_qrC-5v7NOCLECF2IE4FKwqZNCdAWTz6i2V-W0h3FQPNZ2PVAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dt1ajHiIHX_Wc",
           "kind": "google",
           "size": null
         }
@@ -20050,7 +20077,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ATX7cXdnBPgOs96e8v7h72D67gS4jyRV/view%3Fusp%3Dsharing&q=EgREmk8dGOyQ1dgGIjDmD2qzmqgptMrQgjeGArz3lGpKhvOWpJeoLxsr8rB3YwMVkK6QcoDN6-hoA0QOi8YyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C0-9yX67GP0jc",
+          "url": "https://drive.google.com/file/d/1ATX7cXdnBPgOs96e8v7h72D67gS4jyRV/view?usp=sharing",
           "kind": "google",
           "size": null
         }
@@ -20077,7 +20104,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1Ee9opmaoFptT1G1PXQ6rLq1S4CItRHy9/view?usp=share_link",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Ee9opmaoFptT1G1PXQ6rLq1S4CItRHy9/view%3Fusp%3Dshare_link&q=EgQoS4OZGOvZ2tgGIjClt8MRTWGhPcDulypeyKMjx47maFIwcKSuIKrbqi0_LkBwMrJMSjYbwtzothkgFYcyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C3xpvv6oCRz6MB",
           "kind": "google",
           "size": null
         }
@@ -20185,7 +20212,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1wqVv_Tk7nxftaF00xs8ISn956x4EtVoi/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1wqVv_Tk7nxftaF00xs8ISn956x4EtVoi/view%3Fusp%3Dsharing&q=EgQoS4OZGOzZ2tgGIjCIjCKa1ZYr00tsr0SkYtvD3g7JW-hO1-TF5ALjlnuooyZY9H9bYGG22SlmA-exij8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DQ4pqH4IG3uYsB",
           "kind": "google",
           "size": null
         }
@@ -20239,7 +20266,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1HMclASWGeSuPY1Gb1WGlXzNuEBOyLpSA/view?usp=share_link",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1HMclASWGeSuPY1Gb1WGlXzNuEBOyLpSA/view%3Fusp%3Dshare_link&q=EgQoS4OZGO3Z2tgGIjCQxvTKuAH0QutOVKFue9vc-jfUik6qSyomw60-bMn__zCfH7eqPdfOPE03XYwtM8oyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CB9pufuIuyi-cB",
           "kind": "google",
           "size": null
         }
@@ -20293,7 +20320,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1-91WN68mPyXCwrzgfAdijXJsRZF7MEOj/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-91WN68mPyXCwrzgfAdijXJsRZF7MEOj/view%3Fusp%3Dsharing&q=EgQoS4OZGO7Z2tgGIjA6b0ADc6IB8rmIjT4XMjeI6RViE5C_Wm3y0FNUhvZQ-L-FDX7T7R2PaPPs43YLjX0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cdj5Sksqrhk-8B",
           "kind": "google",
           "size": null
         }
@@ -20320,7 +20347,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Rb6uFgJCl_N9HnNYuX7_yFqm1uesr7f8/view%3Fusp%3Dsharing&q=EgREmk8dGO-Q1dgGIjAhL3C8eAvlEtD0fNbV0cXFxL8XWbzVT3sLaWt7BamefWT26x57N1QwftYj1iU3bpIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CNhoay0MH30fsB",
+          "url": "https://drive.google.com/file/d/1Rb6uFgJCl_N9HnNYuX7_yFqm1uesr7f8/view?usp=sharing",
           "kind": "google",
           "size": null
         }
@@ -20347,7 +20374,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1t0ouZo-yRt_lPxbZaas76pny5P9mr6U0/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1t0ouZo-yRt_lPxbZaas76pny5P9mr6U0/view%3Fusp%3Dsharing&q=EgQoS4OZGO7Z2tgGIjBPhmeaTL83OcidzrZvOrroxfNix6zU8fFQvmtLM68EyHdDSopRStmdBvHs8tXEC8EyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dg4ayUoKTRkc0B",
           "kind": "google",
           "size": null
         }
@@ -20455,7 +20482,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1KO8G_hrkVjf7gLHNphPPo_lE-jDyqKtm/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1KO8G_hrkVjf7gLHNphPPo_lE-jDyqKtm/view%3Fusp%3Dsharing&q=EgQoS4OZGPDZ2tgGIjB142hf3U59xF9y1BFcHqA8zvm8bIKTE7uua3-GS9P_fxBztzHXyCtj6JDz_VJ6DtIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DI4ZbY76DpvRw",
           "kind": "google",
           "size": null
         }
@@ -20482,7 +20509,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ECiy_DxIXOov-p5vCsuW2rHiBh1UUhe1/view&q=EgREmk8dGPCQ1dgGIjATd0kBV5Li7cXcUbUTJEax4TJxd40rCMNDncMgQJQlxTpwvuEAcbJk780TTz_-rx8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C114GD-7nBnIEB",
+          "url": "https://drive.google.com/file/d/1ECiy_DxIXOov-p5vCsuW2rHiBh1UUhe1/view",
           "kind": "google",
           "size": null
         }
@@ -20536,7 +20563,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1cFEzItA0eTFShCC29hhOtwOVPBKuFTB3/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1cFEzItA0eTFShCC29hhOtwOVPBKuFTB3/view&q=EgQoS4OZGPDZ2tgGIjD-rL7cUzMZ9Etgq9P9j-WjPARF8B1JetJmIEjRUWeK5ZaK3cZ8rWnqmfcJcfLzWJsyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DWm4jDlpnl0XA",
           "kind": "google",
           "size": null
         }
@@ -20563,7 +20590,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1jjuETdzeOAjBx0qPiVybH98p94zzBd31/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1jjuETdzeOAjBx0qPiVybH98p94zzBd31/view%3Fusp%3Dsharing&q=EgQoS4OZGPDZ2tgGIjDDidrhm_fkxalJG2z8gvUa4chw2MkvFKv9ajDHoQ0vlDwNCUJnM9x5AEBs8NX3g38yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DxwKbfxZeZkIcB",
           "kind": "google",
           "size": null
         }
@@ -20671,7 +20698,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1-7E8mE8Wt_Kob5F4V1jfr6mqUBlHtPvj/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-7E8mE8Wt_Kob5F4V1jfr6mqUBlHtPvj/view&q=EgQoS4OZGPHZ2tgGIjDypbz-TSwBW69rA1aZITjmA5IHXQQQWnLFeoPi7qprT3oTxJrxu7Gz8uxsnQYmBUcyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DFw4qPhKGylY8B",
           "kind": "google",
           "size": null
         }
@@ -20698,7 +20725,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1-MgUPZoViFdX4VkjoDtzFAzfGn8hjf3Z/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-MgUPZoViFdX4VkjoDtzFAzfGn8hjf3Z/view&q=EgQoS4OZGPLZ2tgGIjBfq_5LhhDa8p-vUQRHd4fErVsLpq2QRfkSTnOjo6JWqo-DywQEAdiMedEGeQl8oBwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DApbOmzrzphLwB",
           "kind": "google",
           "size": null
         }
@@ -20806,7 +20833,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1A91TKQL_717OfWN8LJjAYwa2kLj0DAZN/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1A91TKQL_717OfWN8LJjAYwa2kLj0DAZN/view%3Fusp%3Dsharing&q=EgQoS4OZGPPZ2tgGIjCPgV-ua1G49NfIGGc0pgockUKGfdzONfmnwix63LDZ2yEfs9LirjJO3KusNZ0QF-AyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D7zu-4qoGj_egB",
           "kind": "google",
           "size": null
         }
@@ -20860,7 +20887,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ien0_rER5_ztlnNnQEXcgLcX-z2IQ8ar/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ien0_rER5_ztlnNnQEXcgLcX-z2IQ8ar/view&q=EgQoS4OZGPPZ2tgGIjCJfQueyo9SvsEew-hGiKtwcINWFq0nW21kQXPJ-Z99VIa46WX-ps08HqFi26N9V2QyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D9p-ia4Ovfz_4B",
           "kind": "google",
           "size": null
         }
@@ -20887,7 +20914,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ELghhsnKArLDJFThM2v2KjaqCvMLctac/view%3Fusp%3Ddrive_link&q=EgREmk8dGPSQ1dgGIjDRQnZDr127ZoslXvl_clHf6-0qK-lHQmlgvQWyjAp83O71HpI4mVSA0-Y2WLJwucEyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DR9Y-Cs--EubsB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ELghhsnKArLDJFThM2v2KjaqCvMLctac/view%3Fusp%3Ddrive_link&q=EgQoS4OZGPXZ2tgGIjBEcVGck2VNBfR4gJ2Fr63VS8Boj4EvAo0mnxiz7mNzdCy5CYbDc8VUcjUljZHoMS8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CjzPjFiMeC56cB",
           "kind": "google",
           "size": null
         }
@@ -20941,7 +20968,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1_lTrmDL6FTv4ckJC7Uc5KdaBvICt0Cka/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1_lTrmDL6FTv4ckJC7Uc5KdaBvICt0Cka/view&q=EgQoS4OZGPXZ2tgGIjBmfOJMNYK6uXTVC0R2dqaUjph5naC6isS4Ic5Nd6T9MzylpacSviKpRnn3oYrYfVgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dkv-DM29Kzixc",
           "kind": "google",
           "size": null
         }
@@ -20995,7 +21022,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1bhD0_158rarGJJ28_FYgW6PjSzDj2sIc/view&q=EgREmk8dGPWQ1dgGIjDP9wJBBXJ11K84T0jDw2ZQHkGbuqZtbS2o5BcQ31u8Gk4ncjAl8h_z5mcGL3L27aAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CmnoiAjuXy6c4B",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1bhD0_158rarGJJ28_FYgW6PjSzDj2sIc/view&q=EgQoS4OZGPXZ2tgGIjAsQdGFXBCszkxUbEjZ0LAlNgEPEiADDAZywCOg6S-NNtOKZhiOFzqyrcSpeL6plHAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CV9P7_3ei6qSM",
           "kind": "google",
           "size": null
         }
@@ -21022,7 +21049,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/14OweEwhnT6G7MQTJggmn_32q9Hi6FlBU/view%3Fusp%3Dsharing&q=EgREmk8dGPaQ1dgGIjA-jJZUoznYq58zBdJ0RB8c2eMW5dGwkMM1tODnGZnPCzqI_Zhj-xLtjms8D1XZT30yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cl0_v2nbain6UB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/14OweEwhnT6G7MQTJggmn_32q9Hi6FlBU/view%3Fusp%3Dsharing&q=EgQoS4OZGPbZ2tgGIjCcmJjCMj54Wlb8Ef19J5hyPG8lvSEtGuEif4H5k3TglLIdMW239Sy5LEsJ7Y_skzMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dhxp2S6M65v5kB",
           "kind": "google",
           "size": null
         }
@@ -21049,7 +21076,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ycmzWHIuM4t_OrXlPcJkI8uUNrlNVUiY/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ycmzWHIuM4t_OrXlPcJkI8uUNrlNVUiY/view&q=EgQoS4OZGPXZ2tgGIjDHfqe-Sy7gEFSgkE7zNXfyOmHs6EkqaBWfty8CF4PLFHYLj9JquxyFUTnoVWvSrI4yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C__fqtu5nG_Gw",
           "kind": "google",
           "size": null
         }
@@ -21076,7 +21103,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1FNuk6887VsP32q2s9vpDDYetrQoxQIDs/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1FNuk6887VsP32q2s9vpDDYetrQoxQIDs/view&q=EgQoS4OZGPbZ2tgGIjDaViXrLKIH2jsJNQidhIWgGx-Vm-WQeZuu1_2ZxWNFhvP4-Hg0jtELhx5e3NTpPrQyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dx4fuxjubf6MEB",
           "kind": "google",
           "size": null
         }
@@ -21103,7 +21130,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1HuBFhLtueTko6b4F1kW8_IHO1kn7W-u1/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1HuBFhLtueTko6b4F1kW8_IHO1kn7W-u1/view%3Fusp%3Dsharing&q=EgQoS4OZGPbZ2tgGIjC61t8zxOVn_YtygKjQHmr3Qm9g2hy0kaOljgsfvYlu9rb2_Qo17jhO9JGDweV31l0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cj6oDbjv-mo-YB",
           "kind": "google",
           "size": null
         }
@@ -21157,7 +21184,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1HHYkcwXkLSZLWMjLU9HXjy-gnTh0Ap90/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1HHYkcwXkLSZLWMjLU9HXjy-gnTh0Ap90/view&q=EgQoS4OZGPbZ2tgGIjCQiIoNaVwu5H4hr-O6ciz6GJjFUUefWkOb4NgbZx2n_bnlzPVG7CVmOxoWfWP6aXYyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C_uMrVqO_55PwB",
           "kind": "google",
           "size": null
         }
@@ -21184,7 +21211,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1p2ETr620q0LI9yFKz22FtQy0nCg5HGbO/view?usp=share_link",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1p2ETr620q0LI9yFKz22FtQy0nCg5HGbO/view%3Fusp%3Dshare_link&q=EgQoS4OZGPfZ2tgGIjA906kUqkiSnHAYRQWFPNzxjauhxChYHySQt_yTWnnXrOAWLyzG52KFaOsrh_hnU_wyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D28ff0iPmxjZgB",
           "kind": "google",
           "size": null
         }
@@ -21211,7 +21238,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WC02HNqMDwSoaDFYONGTenEEPV0w0KXM/view&q=EgREmk8dGPaQ1dgGIjDBWC4N3fSs371pjRgdsQScjZy-uOcWHYxbF3JzVECeOCL73hoO8x1ZQQ25OYJmoZ0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Ct0I2rrN6r7bgB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WC02HNqMDwSoaDFYONGTenEEPV0w0KXM/view&q=EgQoS4OZGPfZ2tgGIjBJT18jUdw9b0W0cTqg3w8MKD9q2NrVxUzzEnIydJYqC3uRVZZ3M3OJyhfxl93EvzcyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CynsL825LxnSs",
           "kind": "google",
           "size": null
         }
@@ -21238,7 +21265,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1FFMlfWp8wzhtzYGqP69FvpSVjGDafp5v/view&q=EgREmk8dGPeQ1dgGIjA_3MRcZ0FL3FbHQCUL1vrIdgVRjw_-Dzrr269JRoqkanEQIsfGg_OVk-Z4a9w1VTgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Ckg8-7-YvWvdgB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1FFMlfWp8wzhtzYGqP69FvpSVjGDafp5v/view&q=EgQoS4OZGPfZ2tgGIjDpuAsC6lgD-FjQGo8baGv_W3sfQ2iphv6Nv0EoyoROhZQleyuuYOee83DLFJnN4gQyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CQ7LLevZDA0d0B",
           "kind": "google",
           "size": null
         }
@@ -21265,7 +21292,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1J79iX4uVeYAfvHZWUJA_i9efEUkRIP1R/view%3Fusp%3Dsharing&q=EgREmk8dGPeQ1dgGIjDcpHZtld707Al_WW90X0WFUwWIEqJinqn0sqC7RLw1_hG2FyNB0cYrU-fIGGNeX3wyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CI_Yv5g9XJyVg",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1J79iX4uVeYAfvHZWUJA_i9efEUkRIP1R/view%3Fusp%3Dsharing&q=EgQoS4OZGPfZ2tgGIjCvSuCvhA8AH__9yCAM5NDoL7ZsOZoZT4BEhiRtJ4kwY3Yiwf-hVvk8D6kaO69UNMgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CD_POF2av3jLoB",
           "kind": "google",
           "size": null
         }
@@ -21292,7 +21319,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1VKazvTFV_xCn_D7dDh3pcqX0q1rM8bnU/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1VKazvTFV_xCn_D7dDh3pcqX0q1rM8bnU/view%3Fusp%3Dsharing&q=EgQoS4OZGPjZ2tgGIjCLGeobqxImFXCEkegbWlPbwPBOZRV6GkJNYuRa6DL2X7Q0g594t9S2fgPp4fcmP7IyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CXwLn_mICv_3g",
           "kind": "google",
           "size": null
         }
@@ -21319,7 +21346,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1TQhK0rENIjrbvpThDEMj1Wiw6KVyDxh5/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1TQhK0rENIjrbvpThDEMj1Wiw6KVyDxh5/view&q=EgQoS4OZGPnZ2tgGIjA_1v4roWR-gQMpMyatv-JaG9gOU-G9el5ezOqTldIoA8Rn2YjRjv6yEhhTu1H9_EUyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DPmZ3UmpiFgUw",
           "kind": "google",
           "size": null
         }
@@ -21346,7 +21373,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/16QylwZN85RBHKuf8zmLUMGEp6ZOzbyNl/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/16QylwZN85RBHKuf8zmLUMGEp6ZOzbyNl/view&q=EgQoS4OZGPrZ2tgGIjClHCUOp5KNAlCEWM8p-NOOXxWA24V2M79-cftwsCcPWKjGmZ5_kTyztox5P_3BHB8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dwxp7XorDcxlM",
           "kind": "google",
           "size": null
         }
@@ -21400,7 +21427,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1WN8QUyhxCSnH9Oqcqluy9AfQLGDFsRVk/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WN8QUyhxCSnH9Oqcqluy9AfQLGDFsRVk/view&q=EgQoS4OZGPjZ2tgGIjBMVy-Pzn6BTV9710EeuAItxG-Kqosxu66nRSqPrZ3trlxCveciDtBdRH-jtZfarssyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Di8IzohpKXvEw",
           "kind": "google",
           "size": null
         }
@@ -21427,7 +21454,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1eYsxW07Fxp5su8jk9u58_2RabWyPtcoC/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1eYsxW07Fxp5su8jk9u58_2RabWyPtcoC/view%3Fusp%3Dsharing&q=EgQoS4OZGPjZ2tgGIjDSlmZB2PQIOQMbVWXLjB3DIEzfQPcdfLPGzZJzbPKgHg0QQilQM9zYj1rmFAKnLfAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cc8bbcpceWpzY",
           "kind": "google",
           "size": null
         }
@@ -21454,7 +21481,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ix9-9of5KXuHd27eESKt7U4ySczhrz0g/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ix9-9of5KXuHd27eESKt7U4ySczhrz0g/view&q=EgQoS4OZGPjZ2tgGIjA6uqIqW4SiRweOJDIZltDXu3rovlS5iY7ZyAKGnb1QGC1qrYisSRmWzNW6VTOv7OAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cbi_-D0fjspgc",
           "kind": "google",
           "size": null
         }
@@ -21481,7 +21508,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-nQFsq5uxZFzETF17CSOkoG1OG4tPgSv/view&q=EgREmk8dGPiQ1dgGIjAx0EyJqSPI_XFRSmPkZ71hQDI3lE_O4ews6zzPzF_I_eHcxDuAXmCQDHUEJ41d6PAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DwivXSld-_z5EB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-nQFsq5uxZFzETF17CSOkoG1OG4tPgSv/view&q=EgQoS4OZGPnZ2tgGIjCD_3bLjhV2_Sxhbt7f3fCGnd0vCfaKgAyzqCrpLM6MWDzlXX1_aTwU_foSLZI-7fAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DN5dfw4_LvzPkB",
           "kind": "google",
           "size": null
         }
@@ -21535,7 +21562,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1liQeV1BYUngONaubdzWZ9FFfCr_cnp_H/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1liQeV1BYUngONaubdzWZ9FFfCr_cnp_H/view&q=EgQoS4OZGPrZ2tgGIjAAxTfVo9uxVy-4P6dauXRkdfCR8I0VTvl7hKN_m469dWaZZotweC2FK5NW24G7xWgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cz65zyvL_rkiI",
           "kind": "google",
           "size": null
         }
@@ -21562,7 +21589,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/18X7P2AhuZDF5gN4HSNlIcZ5e4jtALZv-/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/18X7P2AhuZDF5gN4HSNlIcZ5e4jtALZv-/view%3Fusp%3Dsharing&q=EgQoS4OZGPvZ2tgGIjCodeAHpE7r8WO7kquC_h8-kaMXr5mqHrDv3r24M2jA5jML1IF5y5YyEFSLD9xTMKsyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dm0PWB5P3RkT4",
           "kind": "google",
           "size": null
         }
@@ -21589,7 +21616,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1bvXWHZWNlRoQ_ohpYYf9LLGIcw34ywW1/view%3Fusp%3Dsharing&q=EgREmk8dGPmQ1dgGIjDko81ueEY8XCdrPD8_u-kguYDTuLvWNTkv5kf2NvuKm75npLIkvWfNJGSAmV8dwWAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DOiufKw7Kdvjk",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1bvXWHZWNlRoQ_ohpYYf9LLGIcw34ywW1/view%3Fusp%3Dsharing&q=EgQoS4OZGPvZ2tgGIjCYe-kCZZsLVeaoQUSbDdlO5i43610uCQSQhVIyO24fl8KD61guhIVdn39JQYHeBKEyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DKwrOm8YrQvQE",
           "kind": "google",
           "size": null
         }
@@ -21643,7 +21670,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ME4Pid-e6UXSLi4UMc20jKQMgcBC0YXf/view?usp=share_link",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ME4Pid-e6UXSLi4UMc20jKQMgcBC0YXf/view%3Fusp%3Dshare_link&q=EgQoS4OZGPvZ2tgGIjCgtn0ib2DjQ8WPVGqwueruXjaCX48Gjzwm7vET7CU7QAYfX5-qelBNEHR3-2d1XdsyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CxyNGCtsXhmA0",
           "kind": "google",
           "size": null
         }
@@ -21750,7 +21777,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1Z5hLmXGxaI816WnIMXnavtEDdwcI5RBA/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Z5hLmXGxaI816WnIMXnavtEDdwcI5RBA/view%3Fusp%3Dsharing&q=EgQoS4OZGP3Z2tgGIjDmiduHW-7ILpMlQb1DEkeWbI0bYf4lHCde44h3ePnpNLH3VZLikdkiHbCeJmUexMgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dvvs67lfzRwsQB",
           "kind": "google",
           "size": null
         }
@@ -21777,7 +21804,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1u3NqBj7VB1I8KsiSzmds4W6WW4om8Edq/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1u3NqBj7VB1I8KsiSzmds4W6WW4om8Edq/view&q=EgQoS4OZGP3Z2tgGIjCPiks97Kz4v1whP8r1cSEx7uNWqQ1mOoGcwibLBGYdTG4xtYWeHiqjOoBT68I84kkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dj89TV5-W4nc0B",
           "kind": "google",
           "size": null
         }
@@ -21804,7 +21831,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/15DVxfBFRvTcKBauthO8zi5ztpHCO7zwU/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/15DVxfBFRvTcKBauthO8zi5ztpHCO7zwU/view&q=EgQoS4OZGP3Z2tgGIjCFU2jxHBzrqB_ffN9V9O_xNQPoyJA2uLVI7v4r96gxOzHrhNdjyHeFsaC7vYApNocyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dt78CKtZW7pLkB",
           "kind": "google",
           "size": null
         }
@@ -21831,7 +21858,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/16jqUhVP2M_VVlgeR69gq9FSYeX18hlEJ/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/16jqUhVP2M_VVlgeR69gq9FSYeX18hlEJ/view&q=EgQoS4OZGP7Z2tgGIjAb9nvYLKM_XYnoWhN7SzgZkliASXx9tRGWU-5HiyCoosvXrWyfUjFUyr_Uev-0ZvMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Ct24mijqy2zi4",
           "kind": "google",
           "size": null
         }
@@ -21858,7 +21885,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1WA_CwRVGledaAsdDOvSFoinZ2XwGXUOJ/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WA_CwRVGledaAsdDOvSFoinZ2XwGXUOJ/view%3Fusp%3Dsharing&q=EgQoS4OZGP7Z2tgGIjBEYU7KOC_N6HItG8ae-vlDmIgOIyK6YvEhWyqZSTvrNz8E8-3C61iH4ucJyCHCkjcyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dk2pex2rWY9dQB",
           "kind": "google",
           "size": null
         }
@@ -21885,7 +21912,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1DkpIX0VGC6UDMOe736yqiQTyNWYUXkvA/view%3Fusp%3Ddrive_link&q=EgREmk8dGPyQ1dgGIjA-AR3mJsutftvPxIQsFbO1wB_RIcWtSRHF2xFCUw7-YpUy5sVBw8E4aDkV8T72cv4yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dh9onG4tP4hbsB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1DkpIX0VGC6UDMOe736yqiQTyNWYUXkvA/view%3Fusp%3Ddrive_link&q=EgQoS4OZGP7Z2tgGIjC667GCahI8fDwHA-IqaetBsRfi5yh9R5uUkbvqDwgC2EsbCGDX-csOgwIKOAt2CAkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DfjLCTuajdpmk",
           "kind": "google",
           "size": null
         }
@@ -21912,7 +21939,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1nJykV5OD9Ahpu89h5aqrwleanQ8DOpLE/view?usp=sharing",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1nJykV5OD9Ahpu89h5aqrwleanQ8DOpLE/view%3Fusp%3Dsharing&q=EgQoS4OZGP7Z2tgGIjAankE3faz7dn4aMaIA1YxDK2dKGOVYzloZ1k7k9-wINxNtvYD2kRpIrlIg1IcJJdgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Co8eqdpqzsh-4B",
           "kind": "google",
           "size": null
         }
@@ -21939,7 +21966,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/18G1Er9ve3FXEV5Tfx4o6A9p3WSFO6L4f/view&q=EgREmk8dGPyQ1dgGIjDHiaAHZ0j-ZSYMu63ezTzV2I7Koo9-YP5FxqumiFKCI7jvVUvTw7ljocCc_-yB_2oyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CO5J-6wYfgp28",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/18G1Er9ve3FXEV5Tfx4o6A9p3WSFO6L4f/view&q=EgQoS4OZGP_Z2tgGIjBj24ZmckQCE3Qos_lAUwYs0ZlFsYHTMKFH5h_qVqhFEJAHmT4jL1dfIehKGuJf0akyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DwyIPv34nGvuwB",
           "kind": "google",
           "size": null
         }
@@ -21966,7 +21993,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1j5GuIavkLJkBgT6AOHkMP17KAQm9sBoN/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1j5GuIavkLJkBgT6AOHkMP17KAQm9sBoN/view&q=EgQoS4OZGP_Z2tgGIjArrZjkNV7cxMRlJc1p1qCFHpfTlHSf0VAsMU5Rr6sWnWP0-AOG01PGI4EPfraSt9cyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Da2IGFlviV6TA",
           "kind": "google",
           "size": null
         }
@@ -22020,7 +22047,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ENcQtYfca0IvzmLNvIbN-vId1SiiTXZa/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ENcQtYfca0IvzmLNvIbN-vId1SiiTXZa/view&q=EgQoS4OZGP_Z2tgGIjBdwB55KkSroxpWdiKLXS6IzYkrX5OSjPeQy79GRu9oyRnUC_UPeprJhTsHUpQh1rIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Czk_DK8sKE0yA",
           "kind": "google",
           "size": null
         }
@@ -22047,7 +22074,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1fcwlxVHUnNZTdzhVwwJ-xOt3xvSQkiVL/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1fcwlxVHUnNZTdzhVwwJ-xOt3xvSQkiVL/view&q=EgQoS4OZGIDa2tgGIjCX2lDtDEvlG14ty0LrFc24D_qVhvWEKBYY7IsDZX1YJdww_L3GTn6mGtWGwAIX4fIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D8tNKTv-mt-SA",
           "kind": "google",
           "size": null
         }
@@ -22101,7 +22128,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1SYTiwPhy-fKmz4uJtfh_Ks51p8JylJNV/view%3Fusp%3Dsharing&q=EgREmk8dGP2Q1dgGIjCg7BEpVzR0qLRP26ZngM89SJV5lCmkdh3QFLva_eJGSOsu-Tx5aJgFzrXtys5D6-8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C8o-a69f6yuuIB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1SYTiwPhy-fKmz4uJtfh_Ks51p8JylJNV/view%3Fusp%3Dsharing&q=EgQoS4OZGIDa2tgGIjCcE51kA1DNiNklkRAklX_wUMUYfPikCoMtm-Lpo_QwRX_wIeKDRMA9qjbZOK0-uFwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C46Y6FiaWY_OUB",
           "kind": "google",
           "size": null
         }
@@ -22128,7 +22155,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1I9Y7D0JBTXr_Yymbl8R1UuZf7tWpVDDg/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1I9Y7D0JBTXr_Yymbl8R1UuZf7tWpVDDg/view&q=EgQoS4OZGIDa2tgGIjCBgjoH8i20adR2ZfaN_bE4FzQQ9qyLg9Ju6_LFJ_xF9ryOmDhE8g63bn5Zu66KudgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dq0ZD9nMWY0VY",
           "kind": "google",
           "size": null
         }
@@ -22155,7 +22182,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1d189lNSDicQgLNqOr1uJsjn-uthHNA3b/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1d189lNSDicQgLNqOr1uJsjn-uthHNA3b/view&q=EgQoS4OZGIHa2tgGIjBHYOHY8Tt9VIBDDV7tQMExzOWh2hIufDOmas8IWbmy0CWWsUhiVbLMdYhlFvtOgWkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cwm4XQ8r3PyJYB",
           "kind": "google",
           "size": null
         }
@@ -22182,7 +22209,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1lHuX155TtOkTwEfXApwNTnnUamCpvpCM/view&q=EgREmk8dGP6Q1dgGIjBjPm8wGJrYE4Ylqu1TpfAOcaLSGDBxuojofUUl7941ZFiPw_Uv0RsC2vOuPLFA_iQyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DJrti_1vfpq_4B",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1lHuX155TtOkTwEfXApwNTnnUamCpvpCM/view&q=EgQoS4OZGIHa2tgGIjDWs5yc-lYCmR8EBKXHDbVcRUGqDU0UQIbdGpHMDkmwahraKCkvsV7f50hz94WzgLMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DeotH4sOr66IIB",
           "kind": "google",
           "size": null
         }
@@ -22209,7 +22236,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1a5dqzwFT7W4ALN1ZQ4HRfQWB1_gYVPns/view&q=EgREmk8dGP6Q1dgGIjCvyu30PD0zs1Qh99_SKKFuJvsTQPtz1pNX1UVF6CYvX6o3smZtCHYj1stUW9UJ_E0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D0zNLZ8Y2apYQB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1a5dqzwFT7W4ALN1ZQ4HRfQWB1_gYVPns/view&q=EgQoS4OZGIHa2tgGIjC6ga9CGkZwXKi3iNfh76p9kb3ubdVykS3c0qBOukvWCSvYuXWIdBBmhyha6L-Y418yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DEp6qp3YazlFQ",
           "kind": "google",
           "size": null
         }
@@ -22236,7 +22263,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1z3iQiRs10JEaprV2aWug4Umbw-HIAYBZ/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1z3iQiRs10JEaprV2aWug4Umbw-HIAYBZ/view&q=EgQoS4OZGIHa2tgGIjBzGVg6bz2qx0PizI5JCEaBZez2c874Az2PsLP9LwvMcehNp6rOpSOttM8aYE2RuDMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CsqNff5dOH_fEB",
           "kind": "google",
           "size": null
         }
@@ -22263,7 +22290,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1G7Mbp4IRq0ezMU1aWylTeoUkt1cQsPLi/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1G7Mbp4IRq0ezMU1aWylTeoUkt1cQsPLi/view&q=EgQoS4OZGILa2tgGIjAO_ZqETBx31XP1Y3BoeMJ3BgBP4Mnxp2U7f12E_xrsTfr-Y9i8_vjmjNsgPtqfFrgyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DY7aHy_IKtoeUB",
           "kind": "google",
           "size": null
         }
@@ -22290,7 +22317,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/10f6JotkwfA_jDIKbWUkX4Pidbh9aPgMm/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/10f6JotkwfA_jDIKbWUkX4Pidbh9aPgMm/view&q=EgQoS4OZGILa2tgGIjBZIyJPzv-WZKSPVwGmpYoCuvhVXmRkb1LdBccMkCkELg7SiTtR4LhnCEbiyKNO-wwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cv4JDC45T-0ZYB",
           "kind": "google",
           "size": null
         }
@@ -22317,7 +22344,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1begTs6h1TAZQO3bIzpF56F6KyGP7NS-O/view&q=EgREmk8dGP-Q1dgGIjC7uU3YWrcUYyOtzF2O7o9eEdvC9LPTu27JgfhtbRAgbykEVD4_j6JtPHkmDFa9e6QyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DC09P_-9ChmZ8B",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1begTs6h1TAZQO3bIzpF56F6KyGP7NS-O/view&q=EgQoS4OZGILa2tgGIjDAaByCjrnFi_TAP6bKR9GP4Lf9PbZ0Wu03u4yn4f_uH97rZGcw-cDdhzoXxUSl76cyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DBoIKyiu7GwNkB",
           "kind": "google",
           "size": null
         }
@@ -22344,7 +22371,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1UBwAhvbKp5BKfLSzU9nCI55oCPrMjVU_/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1UBwAhvbKp5BKfLSzU9nCI55oCPrMjVU_/view&q=EgQoS4OZGIPa2tgGIjBmV1wRpE6WvZ17MENC7iPegIA1StOe1M3RQ7Kbtre-ssi2Be8Q5tnYoob9yA6ydfUyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cmk-KSwpPjzqQB",
           "kind": "google",
           "size": null
         }
@@ -22371,7 +22398,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-gzMhh6AoqM9ASxsue-nvE-_UpfGwOMw/view&q=EgREmk8dGICR1dgGIjCkK2toTjMSkRBFu2AMGO8RvM_32ovobMoerY4bMJQ129ekzUzg5z9ImRqXMQrWWgAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DHt4vt9MmnqaQB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-gzMhh6AoqM9ASxsue-nvE-_UpfGwOMw/view&q=EgQoS4OZGITa2tgGIjB9isdafW09YhXT0b0isMCQs7OjmPukB9X7lRr-_BGYNgGeKZpS54Fs_YzoyxdKDGAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CM24nKhoq61yQ",
           "kind": "google",
           "size": null
         }
@@ -22425,7 +22452,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1c5FfdHL67QtYFbX81BlanS_EBdjDHYGK/view&q=EgREmk8dGIGR1dgGIjBe09LzcvKeU9xw9zabk7-zsaTE6bylbPo13NFVfqoO6xQ0mkyG6l8b59HAFUIfZOIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CPl8W87Y_muYoB",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1c5FfdHL67QtYFbX81BlanS_EBdjDHYGK/view&q=EgQoS4OZGIXa2tgGIjCR2tzl_V13_q6_PM4MAux1SMuk9u1kN2zkJRCW9E2XcKE-fXc2HxFGhVqPJtd7d4QyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C214Ssw5nsy84B",
           "kind": "google",
           "size": null
         }
@@ -22506,7 +22533,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1Ibs2TAZowsTZLU6CYklaY9lL-bVuQUhI/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Ibs2TAZowsTZLU6CYklaY9lL-bVuQUhI/view&q=EgQoS4OZGIba2tgGIjCUcmpStRLKhtvfAICkmVJ9e-S6Re-g-3dgjHTUwUQ7I1pFH9B3i4ZZv9RWouSFmi4yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DU_PCo86zQ8soB",
           "kind": "google",
           "size": null
         }
@@ -22533,7 +22560,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1-uo5Vc0fmzPgUmhNlOjxOPH6bJMYzaFp/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1-uo5Vc0fmzPgUmhNlOjxOPH6bJMYzaFp/view&q=EgQoS4OZGIfa2tgGIjApkp6XI3TSlMg5su1OYTFwHZ6ighSxyMJk_uBDuB4N6OwMdif_mLBci0OU0xtWdToyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Da1qiXsp68_2E",
           "kind": "google",
           "size": null
         }
@@ -22560,7 +22587,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1oWsFo4Akx4xhww-Ly2szO4dJcnP9wxIy/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1oWsFo4Akx4xhww-Ly2szO4dJcnP9wxIy/view&q=EgQoS4OZGIfa2tgGIjDd-Qzyct80A3bwbhXtXARkUj37IJ3-pm7Ds1Ctw8ccSp-2f13LTy1xF9kuqbSNTa8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D_z9HDk5Dx7Tg",
           "kind": "google",
           "size": null
         }
@@ -22587,7 +22614,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1SYXJplGrHkRKBZ_RxZdU-vpBGJygQtZZ/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1SYXJplGrHkRKBZ_RxZdU-vpBGJygQtZZ/view&q=EgQoS4OZGIfa2tgGIjDMNbuOph8eQScNcilZ3SPVdrajlTcN_CXrwLayArOzDCctwZ8RfektTHJYYealolMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dzqdvmkp_s8A0",
           "kind": "google",
           "size": null
         }
@@ -22614,7 +22641,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1ZI0NctYqp79chy-uqlKKiEqkyCZJPaTZ/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1ZI0NctYqp79chy-uqlKKiEqkyCZJPaTZ/view&q=EgQoS4OZGIfa2tgGIjCDcME7NDV0CtxZ_GMdGovOkbsJgJQ-nUQnGnifrmkVHACbRr3GWB5YKZFbf9E9r6MyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DJgbn_-oDeuFk",
           "kind": "google",
           "size": null
         }
@@ -22641,7 +22668,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1kUtpabLELUPHodiUYH0V3CoOuraRJXAA/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1kUtpabLELUPHodiUYH0V3CoOuraRJXAA/view&q=EgQoS4OZGIja2tgGIjB4QwDY6utkXJaU4jlI06e_htpHyU8BCkb3Jz-HgqZfuDzcqYsjLpxyACGwXe-oFH0yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DetK7z877sxt0B",
           "kind": "google",
           "size": null
         }
@@ -22668,7 +22695,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1twS5hp-lavedg7aDmtxuGIFAX9FRqYqG/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1twS5hp-lavedg7aDmtxuGIFAX9FRqYqG/view&q=EgQoS4OZGIna2tgGIjDq8_bV3jhvSg2a7zU8RDbk9cgSEl44NGqaJT2R90Mcxn7YmfWvgcmRsPMDTKhkCKQyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cr2faAreTQvCY",
           "kind": "google",
           "size": null
         }
@@ -22695,7 +22722,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1eGxqleK3ymQCp2b9uRjDIWaNnrZuqfRz/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1eGxqleK3ymQCp2b9uRjDIWaNnrZuqfRz/view&q=EgQoS4OZGIja2tgGIjBHyo7gNiF0PJheU2VwfFodCLW3wTkqckauOYYdvjNDoVgAo1dtVRfTj016w3AayekyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D67uSSp8S2wkA",
           "kind": "google",
           "size": null
         }
@@ -22722,7 +22749,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WFraOMaLAhqcJeopGrNKJ4bIYda6XBvD/view&q=EgREmk8dGIWR1dgGIjCeVLslyVSEMV3QncQWx8Hd_OROlMb7jwyltNTsjJzaiyCQLNdS6MjTNn9uSasMuIEyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dkhs35_oWs_Vs",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1WFraOMaLAhqcJeopGrNKJ4bIYda6XBvD/view&q=EgQoS4OZGIra2tgGIjCV7ovbIKLP2C_WpdHNlP09CDMsvy3tT3yQHwpJpGg6hkeyJUPOeVtnNzvVwzzVRCkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cym76W4MyAu44B",
           "kind": "google",
           "size": null
         }
@@ -22749,7 +22776,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://drive.google.com/file/d/1b4AA0PMVXSLdqCMtQrZX49VcXqQQAxxU/view",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1b4AA0PMVXSLdqCMtQrZX49VcXqQQAxxU/view&q=EgQoS4OZGIna2tgGIjC6r1DzghQPGkbjm9_3Gzkov2uaWmnYdeMzNEcqwfhC6oer_rzU_W5XK7jNi_BmoE8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dk2K3clOjwsxw",
           "kind": "google",
           "size": null
         }
@@ -22884,7 +22911,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1TbhXRoQjSC1mN-yTrJqr5XvzoYWKRcO8/view%3Fusp%3Dsharing&q=EgREmk8dGIWR1dgGIjC83z_pHvly1u1_4UaYTlDhOPCiJIRKbc0Q_WY6m72lovszXXIFnznh0F34EzU6-6kyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CEsraoj5rHnTQ",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1TbhXRoQjSC1mN-yTrJqr5XvzoYWKRcO8/view%3Fusp%3Dsharing&q=EgQoS4OZGIva2tgGIjAvOJT7cE5pMZB-MKpJyhVzL92lqiU_jWw7JZuJSrE8nfUE9eBlNqytC3WRkVAM42EyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dc3JnfgLfWv1w",
           "kind": "google",
           "size": null
         }
@@ -22911,7 +22938,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1hkKn74IK-OvqdXfnz0DngcM3PhUmD0aP/view%3Fusp%3Dsharing&q=EgREmk8dGIaR1dgGIjClYXnV7vxoU8QbONPhU6c6EwXWa2Pk7xNcfceIrKfihdtZXZJxjly60faaKToeRTAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D7xf7pzu239lo",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1hkKn74IK-OvqdXfnz0DngcM3PhUmD0aP/view%3Fusp%3Dsharing&q=EgQoS4OZGIva2tgGIjD1Y6hA8xVnysmHK7IUPs-_ZtiJkWlgGAxDTQCuRr07hb4ZIKk_JVYPpvlvXTSxXqwyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Dv-9P9pOLI9ewB",
           "kind": "google",
           "size": null
         }
@@ -23072,7 +23099,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1gE0-_cCUsMjrfQswc0RwtwjmCMBQGJrY/view&q=EgREmk8dGIeR1dgGIjCqsepHKYxUaU47fUSUI4YazjMR46RnNGm4J4NCdVAm2ezRnAgvTIwjUX_Tu2ubQVcyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Deg77BsY74vJ8B",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1gE0-_cCUsMjrfQswc0RwtwjmCMBQGJrY/view&q=EgQoS4OZGIza2tgGIjAKzm5AzCUW1OD_SeZscWlKTAccqOoqh4UA2nHkoP-bOjsToORs4ZTtz46-jgezwdIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Damq6VjISFmacB",
           "kind": "google",
           "size": null
         }
@@ -23126,7 +23153,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Ll8YUXV7ujCfnWPQ-Qgi8vMNNu5v0vh8/view&q=EgREmk8dGIeR1dgGIjCJUR9UNSe6orgOn3-t0cgLUSxeqsfMWqSmEoOB-50aAH6ZIZlZjyvrAZiTHqO4bN8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CPibmj2dnqhg0",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1Ll8YUXV7ujCfnWPQ-Qgi8vMNNu5v0vh8/view&q=EgQoS4OZGI3a2tgGIjAQy_AJgcVhpKhXSht_bEXPB4flx5NnnbW5Z9ax9eZxVwu-2_IVUjYtvy2C2XtaV3YyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C1hcSLj_eVy5UB",
           "kind": "google",
           "size": null
         }
@@ -23180,7 +23207,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/13bvup37EoieHugHzXPt9rTDSAM5PPj6J/view%3Fusp%3Dsharing&q=EgREmk8dGIiR1dgGIjC_fc91U0X9WQ8QJZz2_h32d13-MkLvi45tPWgo842FVL0QtJLGbVn3IwxT8WaLATYyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cdlpyg_dWKp3I",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/13bvup37EoieHugHzXPt9rTDSAM5PPj6J/view%3Fusp%3Dsharing&q=EgQoS4OZGI7a2tgGIjBkXNgYOy0oPwtDXHJe8J26XCmvlbqX9MyYZH0be36A_Ojmc36cHLcbmRx4ITw1AQkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cqhe2345qfzsUB",
           "kind": "google",
           "size": null
         }
@@ -23207,7 +23234,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1O2HnoIoSjf4k3akj_g7dDCOMhru6xOvn/view&q=EgREmk8dGImR1dgGIjDzqIkrGuABGn5CAr0LOhwq8zE4NpNWO-TONIqpzPIgZaUzmcLAFl0eQraEO5XdtP4yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2D0usr1oajVzAY",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1O2HnoIoSjf4k3akj_g7dDCOMhru6xOvn/view&q=EgQoS4OZGI_a2tgGIjCF5hG2cof9neB4uuLyXO2AlCOWLnFwsVbzUyRbxVahxSfweyj81ZLQi__gQ_N1kIIyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DL26Csm5aIq1Q",
           "kind": "google",
           "size": null
         }
@@ -23234,7 +23261,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1aIKSR1oBpzfV_FJJ_oxNVgVRyHQqZp70/view&q=EgREmk8dGImR1dgGIjApbK_d_eYWr0SGicE05JrsEQkNqP50kmP010wjHKWJXmnHKIflHFyOp1akxYFEVa8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Cs-MqmzdDkrxU",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1aIKSR1oBpzfV_FJJ_oxNVgVRyHQqZp70/view&q=EgQoS4OZGI_a2tgGIjBIWPBuuxfhEQlWtNddwOjYTtzHXM3eGY8OGECgBZbeKfmcM97v-paoV6c1Bupl_jAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Ctk9Cq993ZpBA",
           "kind": "google",
           "size": null
         }
@@ -23261,7 +23288,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1MR5TU0odR4I717iOVVkvEcUBmQWAfxbj/view&q=EgREmk8dGIqR1dgGIjBx7HTQyk4xzm_T4gTtbnO6PDvQblk5mpLZ3LI8aHljQ287ZIcsbkfXM058Zol9w0QyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DXuaSc5ZXjqRc",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1MR5TU0odR4I717iOVVkvEcUBmQWAfxbj/view&q=EgQoS4OZGJDa2tgGIjB6D0y4zsmfCe1tTUrjXGpRPEyh47C5qcMIOQv1L2VfYm88wENtauSvmI7mwDNHylUyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CakYvIpa_VoR8",
           "kind": "google",
           "size": null
         }
@@ -23420,7 +23447,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/13fGvaxcF9pOvXaG8Z8LeRRBhbe6BITPK/view%3Fusp%3Dsharing&q=EgREmk8dGIqR1dgGIjCUMokIxB3HAPDCQy6fAj6htwu6EbnnRlPHkMXCtOQc9x6_Pp0fM3pxeesFw7gUaw8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DCoPe2otKA0ik",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/13fGvaxcF9pOvXaG8Z8LeRRBhbe6BITPK/view%3Fusp%3Dsharing&q=EgQoS4OZGI_a2tgGIjBfCjshaP7Zo4-f3ta_m-Hwyny7qvGZE35DBgNdVcneLquyH-fjVwy26gUI9Bp4G14yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DprZHQ9qa50psB",
           "kind": "google",
           "size": null
         }
@@ -23553,7 +23580,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1_dlpPMgmNR7T-gyTt84TmpIKH2fYNUB1/view&q=EgREmk8dGI-R1dgGIjDWEqYQcEB5A3EAbsWqEIwxhwQjgKSg_w6kRUt3WWj0UnGVb69c7eK5DLv12tKGRbMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DVz5rNsby4xys",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1_dlpPMgmNR7T-gyTt84TmpIKH2fYNUB1/view&q=EgQoS4OZGJXa2tgGIjClSrC7Jhp_LJLwvkSH6PPxm2g4xR_aE4fQmc7aoVFVpZGZGECptkbl9TexpW9ezfkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2C1uIP_n8TDhOUB",
           "kind": "google",
           "size": null
         }
@@ -23580,7 +23607,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1_vF4zGbRk517aJmm1Z7mMQc_RFh5u9g2/view%3Fusp%3Dsharing&q=EgREmk8dGI-R1dgGIjALs7CoFLF2ImmlNsractkQY7hPkI5rF6M_wQvw_c1EA9owcMedBdvhsyYhND1V7UMyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CikKTC1q7e0zs",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1_vF4zGbRk517aJmm1Z7mMQc_RFh5u9g2/view%3Fusp%3Dsharing&q=EgQoS4OZGJXa2tgGIjD6cHkhYm_ReOwp1sDFYby3IEKvstXOU3q6YAFSLUs9Cp7PHaVGxJ2_TT8otAGZQ6YyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CV0dPm1_TPnfIB",
           "kind": "google",
           "size": null
         }
@@ -23607,7 +23634,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1QVmHCCy1jPZNa9rFYkMuqgTLkK1IWIdY/view%3Fusp%3Dsharing&q=EgREmk8dGI-R1dgGIjDAGmaG2ydBZa6QZMPRIhXVBBzk2iMT2tBkc4NwdvYJF1iRLEVywd-Ld5hO83aqRQsyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Chq6qT5PqO_Ug",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1QVmHCCy1jPZNa9rFYkMuqgTLkK1IWIdY/view%3Fusp%3Dsharing&q=EgQoS4OZGJba2tgGIjDYhnYdKJ4PNm4Jh7D4nI-gMbXLKs0QTRNyLsehsUmljqq74F5KfCdu3qcCZ8OsodAyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2CR-NH6uo3TiIUB",
           "kind": "google",
           "size": null
         }
@@ -23634,7 +23661,7 @@
       "mirrors": [
         {
           "label": "Google Drive",
-          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1JDaC05DNtYYnnPwzXmZjnPuB7WMVPN_a/view%3Fusp%3Dsharing&q=EgREmk8dGJCR1dgGIjBZWPvWYuqzZFfNLSS0WOBe8Ml63kDVPhau7ADRDFubk1WpShw_NfsJSSqSJNhL8-8yAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2DdqLjj9Mue5Ss",
+          "url": "https://www.google.com/sorry/index?continue=https://drive.google.com/file/d/1JDaC05DNtYYnnPwzXmZjnPuB7WMVPN_a/view%3Fusp%3Dsharing&q=EgQoS4OZGJfa2tgGIjAmmU7NmT2QT_AY83i_PDYj9zenmzBj7pJSMPxymNMstp9gvXVU4MxrdX8M_NZL2BkyAnJSShFTT1JSWV9JU1BfTUVTU0FHRVoBQ2Ddm9Sh7-Go0Rc",
           "kind": "google",
           "size": null
         }
