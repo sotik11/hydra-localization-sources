@@ -5,34 +5,6 @@
   "siteUrl": "https://boosty.to/synthvoiceru",
   "localizations": [
     {
-      "title": "Dragon's Dogma 2",
-      "studio": "SynthVoiceRu",
-      "studioUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
-      "authorsHtml": "<p>SynthVoiceRu</p>",
-      "language": "Русский",
-      "hasText": false,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralText": false,
-      "hasNeuralVoice": true,
-      "hasNeuralDub": true,
-      "version": null,
-      "size": "2.61 GB",
-      "updatedAt": null,
-      "pageUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
-      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
-      "inDevelopment": false,
-      "fileName": "SynthVoiceRu_DD2_DUB.exe",
-      "mirrors": [
-        {
-          "label": "Boosty (поддержать авторов)",
-          "url": "https://boosty.to/synthvoiceru/posts/fa5cd667-5cda-4eb3-aefd-1de0509f2da5",
-          "kind": "other"
-        }
-      ],
-      "steamAppId": "2054970"
-    },
-    {
       "title": "Kingdom Come: Deliverance 2",
       "studio": "SynthVoiceRu",
       "studioUrl": "https://www.playground.ru/kingdom_come_deliverance_2/file/kingdom_come_deliverance_2_rusifikator_zvuka_nejrosetevoj_perevod_v09_06_2025_synthvoiceru-1751616",
@@ -59,6 +31,34 @@
         }
       ],
       "steamAppId": "1771300"
+    },
+    {
+      "title": "Dragon's Dogma 2",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
+      "authorsHtml": "<p>SynthVoiceRu</p>",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": true,
+      "version": null,
+      "size": "2.61 GB",
+      "updatedAt": null,
+      "pageUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "fileName": "SynthVoiceRu_DD2_DUB.exe",
+      "mirrors": [
+        {
+          "label": "Boosty (поддержать авторов)",
+          "url": "https://boosty.to/synthvoiceru/posts/fa5cd667-5cda-4eb3-aefd-1de0509f2da5",
+          "kind": "other"
+        }
+      ],
+      "steamAppId": "2054970"
     },
     {
       "title": "Grand Theft Auto 5",
