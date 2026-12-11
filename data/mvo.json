@@ -1052,7 +1052,7 @@
       ]
     },
     {
-      "steamAppId": "2229870",
+      "steamAppId": "2229890",
       "title": "Command & Conquer: Tiberian Dawn",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -1435,7 +1435,7 @@
       ]
     },
     {
-      "steamAppId": "2229870",
+      "steamAppId": "2229890",
       "title": "Command & Conquer:  Red Alert",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -2874,6 +2874,60 @@
         {
           "label": "Google Drive",
           "url": "https://drive.google.com/file/d/1MXDUE1go0zdUkSPyWJuvU-2WoLZ63cAP",
+          "kind": "google"
+        }
+      ]
+    },
+    {
+      "steamAppId": "955050",
+      "title": "Bright Memory",
+      "studio": "Mechanics VoiceOver",
+      "studioUrl": "https://rgmvo.ru",
+      "language": "Русский",
+      "hasVoice": true,
+      "hasText": true,
+      "version": "1.0",
+      "updatedAt": "11.12.2026",
+      "requiredGameVersion": null,
+      "howToInstallHtml": "<p><strong>Установка:</strong></p><p>Следуйте инструкциям инсталлятора. Установка полностью автоматическая.</p><br><p><strong>Удаление:</strong></p><p>Зайдите в директорию Install_Rus_Snd и запустите файл unins***.exe.</p>",
+      "pageUrl": "https://rgmvo.ru/game/bright-memory/",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/d/-b0p9dlNHgPXPA",
+          "kind": "yandex"
+        },
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/file/d/1MK-hnzrgcwENNVtUFaQ3SU0RWGwHJPV9",
+          "kind": "google"
+        }
+      ]
+    },
+    {
+      "steamAppId": "1178830",
+      "title": "Bright Memory: Infinite",
+      "studio": "Mechanics VoiceOver",
+      "studioUrl": "https://rgmvo.ru",
+      "language": "Русский",
+      "hasVoice": true,
+      "hasText": true,
+      "version": "1.0",
+      "updatedAt": "11.12.2026",
+      "requiredGameVersion": "Любая",
+      "howToInstallHtml": "<p><strong>Установка:</strong></p><p>Следуйте инструкциям инсталлятора. Установка полностью автоматическая.</p><br><p><strong>Удаление:</strong></p><p>Зайдите в директорию Install_Rus_Snd и запустите файл unins***.exe.</p>",
+      "pageUrl": "https://rgmvo.ru/game/bright-memory-infinite/",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/d/1GNwbgIG7hj0_Q",
+          "kind": "yandex"
+        },
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/file/d/1irB1LJP6aQwLUcpj16qgrDmb4xUlorwp",
           "kind": "google"
         }
       ]
