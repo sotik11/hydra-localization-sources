@@ -15,8 +15,8 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "1",
-      "updatedAt": "09.12.2026",
+      "version": "2",
+      "updatedAt": "18.12.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/grand-theft-auto-vi-turkce-yama-indir",
       "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini herhangi bir konuma çıkartın. Türkçe yama exesini çalıştırın. Dosya Seç kısmından oyunu başlattığınız exe hangi konumdaysa, o konumu seçin. Kurulacak yeri seçtikten sonra Steam yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosya konumundaki \"Gta6_YamaKaldır.exe\"'si üzerinden kaldırabilirsiniz.</div>",
       "authorsHtml": "<p>Sweaty, VolkTyson, Indra</p>",
@@ -25,7 +25,7 @@
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_8f7a7d4353354ed4a3eba67676c0a42e.zip?dn=Grand%2520Theft%2520Auto%2520VI%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_9c871899387645deb086df84b952c911.zip?dn=Grand%2520Theft%2520Auto%2520VI%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V2.zip",
           "kind": "direct"
         }
       ]
@@ -1379,33 +1379,6 @@
       "steamAppId": "4197610"
     },
     {
-      "title": "Better Than Dead",
-      "studio": "Calypso Çeviri",
-      "studioUrl": "https://www.calypsoceviri.com",
-      "language": "Türkçe",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": "1",
-      "updatedAt": "23.06.2026",
-      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/better-than-dead-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak için oyunun dosya konumundaki \"BTD_YamaKaldır.exe\"'sini çalıştırabilirsiniz.</div>",
-      "authorsHtml": "<p>VolkTyson</p>",
-      "size": "2.61 MB",
-      "inDevelopment": false,
-      "mirrors": [
-        {
-          "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_17c5ec406ff249b788b5420bcbe35fbb.rar?dn=Better%2520Than%2520Dead%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.rar",
-          "kind": "direct"
-        }
-      ],
-      "steamAppId": "2599690"
-    },
-    {
       "title": "Paralives",
       "studio": "Calypso Çeviri",
       "studioUrl": "https://www.calypsoceviri.com",
@@ -1512,33 +1485,6 @@
         }
       ],
       "steamAppId": "1092660"
-    },
-    {
-      "title": "Dead as Disco",
-      "studio": "Calypso Çeviri",
-      "studioUrl": "https://www.calypsoceviri.com",
-      "language": "Türkçe",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": "3",
-      "updatedAt": "30.09.2026",
-      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/dead-as-disco-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak için oyunun dosya konumundaki \"DeadasDisco_YamaKaldır.exe\"'sini çalıştırabilirsiniz.</div>",
-      "authorsHtml": "<p>CrimsonSwift, VolkTyson</p>",
-      "size": "4.81 MB",
-      "inDevelopment": false,
-      "mirrors": [
-        {
-          "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_c6e32458504c40c0aff5d656336df9ff.zip?dn=Dead%2520as%2520Disco%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V3.zip",
-          "kind": "direct"
-        }
-      ],
-      "steamAppId": "3404260"
     },
     {
       "title": "Motorslice",
@@ -2889,32 +2835,6 @@
       "steamAppId": "233290"
     },
     {
-      "title": "HiFi Rush",
-      "studio": "Calypso Çeviri",
-      "studioUrl": "https://www.calypsoceviri.com",
-      "language": "Türkçe",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": "1",
-      "updatedAt": "23.06.2026",
-      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/hifi-rush-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. Kurulumu yaptıktan sonra, rar dosyasının içindeki kurulum notlarındaki adımları yapmayı unutmayın.<br><br>Yamayı kaldırmak için oyunun dosya konumundaki HifiRush_YamaKaldır.exe'sinden kaldırabilirsin.</div>",
-      "authorsHtml": "<p>Indra</p>",
-      "size": "3.37 MB",
-      "inDevelopment": false,
-      "mirrors": [
-        {
-          "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_8e56411ed2d24112a1095d91f94c62fb.rar?dn=Hifi%2520Rush%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.rar",
-          "kind": "direct"
-        }
-      ]
-    },
-    {
       "title": "Batman Arkham Knight + DLC",
       "studio": "Calypso Çeviri",
       "studioUrl": "https://www.calypsoceviri.com",
@@ -3099,33 +3019,6 @@
           "kind": "direct"
         }
       ]
-    },
-    {
-      "title": "Immortals Fenyx Rising + DLC",
-      "studio": "Calypso Çeviri",
-      "studioUrl": "https://www.calypsoceviri.com",
-      "language": "Türkçe",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": "1",
-      "updatedAt": "23.06.2026",
-      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/immortal-fenyx-rising-dlc-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. Korsan ve Ubisoft için Steam butonu seçilmelidir.<br><br>Yamayı kaldırmak için oyunun dosya konumundaki IFR_YamaKaldır.exe'sinden kaldırabilirsin.</div>",
-      "authorsHtml": "<p>Indra, Sweaty</p>",
-      "size": "2.56 MB",
-      "inDevelopment": false,
-      "mirrors": [
-        {
-          "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_00c2a0e6f9134a048c9d610c8db5e775.rar?dn=Immortals%2520Fenyx%2520Rising%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.rar",
-          "kind": "direct"
-        }
-      ],
-      "steamAppId": "2221920"
     },
     {
       "title": "Radiolight",
@@ -3801,33 +3694,6 @@
         }
       ],
       "steamAppId": "1392860"
-    },
-    {
-      "title": "Cult of the Lamb",
-      "studio": "Calypso Çeviri",
-      "studioUrl": "https://www.calypsoceviri.com",
-      "language": "Türkçe",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": "23.06.2026",
-      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/culf-of-the-lamb-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz.<br><br>Yamayı kaldırmak için oyunun dosyalarını doğrulamanız gerekiyor.</div>",
-      "authorsHtml": "<p>Indra</p>",
-      "size": "15.6 MB",
-      "inDevelopment": false,
-      "mirrors": [
-        {
-          "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_b63955ff3fa64a19907032862b83d8c6.zip?dn=Cult%2520of%2520the%2520Lamb%2520T%25C3%25BCrk%25C3%25A7e%2520Yama.zip",
-          "kind": "direct"
-        }
-      ],
-      "steamAppId": "1313140"
     },
     {
       "title": "Heavy Rain",
