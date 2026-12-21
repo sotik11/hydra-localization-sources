@@ -5,6 +5,33 @@
   "siteUrl": "https://www.calypsoceviri.com",
   "localizations": [
     {
+      "title": "A Plague Tale: Innocence",
+      "studio": "Calypso Çeviri",
+      "studioUrl": "https://www.calypsoceviri.com",
+      "language": "Türkçe",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": "1",
+      "updatedAt": "21.12.2026",
+      "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/a-plague-tale-innocence-turkce-yama-indir",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz. <br><br>Yamayı kaldırmak isterseniz, oyunun dosyalarını doğrulamanız yeterli olacaktır.</div>",
+      "authorsHtml": "<p>N.</p>",
+      "size": "22.5 MB",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Calypso Çeviri",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_2ba8721514cd41c48c0255d2e2355e9b.zip?dn=A%2520Plague%2520Tale%2520Innocence%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V1.zip",
+          "kind": "direct"
+        }
+      ],
+      "steamAppId": "752590"
+    },
+    {
       "title": "Slime Rancher",
       "studio": "Calypso Çeviri",
       "studioUrl": "https://www.calypsoceviri.com",
@@ -4863,17 +4890,17 @@
       "hasNeuralVoice": false,
       "hasNeuralDub": false,
       "hasNeuralText": false,
-      "version": "3",
-      "updatedAt": "12.11.2026",
+      "version": "4",
+      "updatedAt": "21.12.2026",
       "pageUrl": "https://www.calypsoceviri.com/turkce-yamalar/graveyard-keeper-turkce-yama-indir",
-      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz.<br><br>Yamayı kaldırmak için dosya konumundaki Graveyard_YamaKaldır.exe den yamayı kaldırabilirsiniz.</div>",
+      "howToInstallHtml": "<div>Aşağıda vermiş olduğumuz linkten indirdiğiniz Rar dosyasındaki Türkçe Yama exesini, oyunun kurulu olduğu ana dosya konumuna atarak, Türkçe yama exesini çalıştırın. Oyunun ana dosya konumunun seçili olduğunu kontrol ettikten sonra, hangi platformdan oynuyorsanız, o platformun yükle butonuna basarak yamayı yükleyebilirsiniz.<br><br>Yamayı kaldırmak için oyunun dosyalarını doğrulamanız gerekiyor.</div>",
       "authorsHtml": "<p>Indra</p>",
-      "size": "3.49 MB",
+      "size": "3.85 MB",
       "inDevelopment": false,
       "mirrors": [
         {
           "label": "Calypso Çeviri",
-          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_a81b5e8efedf457b9b9f9b0438b1d936.zip?dn=Graveyard%2520Keeper%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V3.zip",
+          "url": "https://www.calypsoceviri.com/_files/archives/7d262d_efd179eeb3294a3fb567d3c44b43136e.zip?dn=Graveyard%2520Keeper%2520T%25C3%25BCrk%25C3%25A7e%2520Yama%2520V4.zip",
           "kind": "direct"
         }
       ],
