@@ -5,6 +5,72 @@
   "siteUrl": "https://lokalizace.net",
   "localizations": [
     {
+      "title": "Derelikt",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/derelikt",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/derelikt",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
+      "changelogHtml": "<div><p>Překlad je na prosincový update</p><p><strong>Nová verze 0.9</strong></p><p>Překlad je na verzi Hotfix 3</p></div>",
+      "authorsHtml": "<p>Lukyn92</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "3810510"
+    },
+    {
+      "title": "Hollow Knight: Silksong",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/hollow-knight-silksong",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/hollow-knight-silksong",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 0.5-GamePass</strong></p><p>update hry 1.1.33502 - pro GamePass</p><p><strong>Nová verze 0.5-Steam</strong></p><p>update hry 1.1.33502 - pro Steam</p><p><strong>Nová verze 0.4-XboxGamePass</strong></p><p>update hry <span style=\"color: rgb(234, 234, 235)\">1.1.33404 - verze pro Xbox Game Pass</span></p><p><strong>Nová verze 0.4-Steam</strong></p><p>update hry <span style=\"color: rgb(234, 234, 235)\">1.1.33404 - verze pro Steam</span></p><p><strong>Nová verze 0.3</strong></p><p>Zprovoznění hry na update a dlc Sea of Sorrow</p><p>DLC není přeloženo</p><p>Nahrána nová verze překladu: 0.2</p><p><strong>Nová verze 0.1</strong></p><p>první test verze</p></div>",
+      "authorsHtml": "<p>MikeCZ</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "1030300"
+    },
+    {
+      "title": "Thief: The Dark Project Remastered (2026)",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/thief-the-dark-project-remastered-2026",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/thief-the-dark-project-remastered-2026",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce. Nebo použijte CZ Manager, který češtinu do hry nainstaluje automaticky.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.00</strong></p><p>Hafo opráv + přeloženo vše včetně fenomenální nové kampaně <strong>The Tarnished Mirror. </strong>Kompatibilní s verzemi 1.1.2 a staršími.</p><p><strong>Nová verze 0.7</strong></p><p>BETA verze pro nedočkavce. Adaptace mé <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"text-primary underline\" href=\"https://lokalizace.net/localizations/thief-gold\"><strong><u>původní lokalizace</u></strong></a> na remaster. V aktuální BETA verzi je přeloženo vše kromě nové kampaně The Tarnished Mirror.</p></div>",
+      "authorsHtml": "<p>miracle.flame</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "4200960"
+    },
+    {
       "title": "Replaced",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/replaced-demo",
@@ -616,29 +682,7 @@
       "steamAppId": "291650"
     },
     {
-      "title": "Hollow Knight: Silksong",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/hollow-knight-silksong",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/hollow-knight-silksong",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 0.4-XboxGamePass</strong></p><p>update hry <span style=\"color: rgb(234, 234, 235)\">1.1.33404 - verze pro Xbox Game Pass</span></p><p><strong>Nová verze 0.4-Steam</strong></p><p>update hry <span style=\"color: rgb(234, 234, 235)\">1.1.33404 - verze pro Steam</span></p><p><strong>Nová verze 0.3</strong></p><p>Zprovoznění hry na update a dlc Sea of Sorrow</p><p>DLC není přeloženo</p><p>Nahrána nová verze překladu: 0.2</p><p><strong>Nová verze 0.1</strong></p><p>první test verze</p></div>",
-      "authorsHtml": "<p>MikeCZ</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1030300"
-    },
-    {
-      "title": "Kingdom Two Crowns",
+      "title": "Kingdom Two Crowns CZ",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/kingdom-two-crowns-1",
       "language": "Čeština",
@@ -1205,28 +1249,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "3634520"
-    },
-    {
-      "title": "Derelikt",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/derelikt",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/derelikt",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 0.9</strong></p><p>Překlad je na verzi Hotfix 3</p></div>",
-      "authorsHtml": "<p>Lukyn92</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3810510"
     },
     {
       "title": "Monolith",
@@ -9521,7 +9543,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "226840"
+      "steamAppId": "2772750"
     },
     {
       "title": "Agatha Christie - The ABC Murders (2016)",
@@ -9542,8 +9564,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "374900"
+      "mirrors": []
     },
     {
       "title": "Codename: Panzers - Cold War (2009)",
@@ -9673,8 +9694,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1022710"
+      "mirrors": []
     },
     {
       "title": "Neverwinter Nights 2 (2006)",
@@ -9759,7 +9779,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1123830"
+      "steamAppId": "3759820"
     },
     {
       "title": "Farm Manager 2018",
@@ -9781,7 +9801,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "495560"
+      "steamAppId": "3759820"
     },
     {
       "title": "Stronghold Crusader HD + Extreme (2012)",
@@ -9824,8 +9844,7 @@
       "authorsHtml": "<p>Lost And Found 2</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "40950"
+      "mirrors": []
     },
     {
       "title": "Dungeon Keeper 2 (1999)",
@@ -9869,7 +9888,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "256290"
+      "steamAppId": "5638030"
     },
     {
       "title": "Woodruff and the Schnibble of Azimuth (1995)",
@@ -9954,8 +9973,7 @@
       "authorsHtml": "<p>Lost And Found 2</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "316790"
+      "mirrors": []
     },
     {
       "title": "Drawful 2 (2016)",
@@ -9976,8 +9994,7 @@
       "authorsHtml": "<p>DarbyCzech</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "442070"
+      "mirrors": []
     },
     {
       "title": "The Jackbox Party Pack 3 (2016)",
@@ -10043,7 +10060,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "22100"
+      "steamAppId": "321300"
     },
     {
       "title": "Galactic Civilizations IV (2022)",
@@ -10108,8 +10125,7 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1082430"
+      "mirrors": []
     },
     {
       "title": "Dawn of Man (2019)",
@@ -10130,8 +10146,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "858810"
+      "mirrors": []
     },
     {
       "title": "Life is Feudal: Forest Village (2017)",
@@ -10174,8 +10189,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "7600"
+      "mirrors": []
     },
     {
       "title": "Art of Murder: FBI Confidential (2008)",
@@ -10218,8 +10232,7 @@
       "authorsHtml": "<p>Lost And Found 2</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "291770"
+      "mirrors": []
     },
     {
       "title": "Face Noir (2013)",
@@ -10306,8 +10319,7 @@
       "authorsHtml": "<p>Lost And Found 2</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "25830"
+      "mirrors": []
     },
     {
       "title": "Quest for Glory IV: Shadows of Darkness (1993)",
@@ -10371,7 +10383,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1924020"
+      "steamAppId": "1401070"
     },
     {
       "title": "Another World (2013)",
@@ -10392,8 +10404,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1246390"
+      "mirrors": []
     },
     {
       "title": "King's Bounty mód Red Sands (2011)",
@@ -10501,8 +10512,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "609320"
+      "mirrors": []
     },
     {
       "title": "The Inner World (2013)",
@@ -10588,8 +10598,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "743390"
+      "mirrors": []
     },
     {
       "title": "DISTRAINT: Deluxe Edition (2015)",
@@ -10674,8 +10683,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "595060"
+      "mirrors": []
     },
     {
       "title": "Age of Wonders - Planetfall",
@@ -10697,7 +10705,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "718850"
+      "steamAppId": "61500"
     },
     {
       "title": "Men of War: Assault Squad 2 (2014)",
@@ -10740,8 +10748,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "295790"
+      "mirrors": []
     },
     {
       "title": "Gnomes Garden (2015)",
@@ -10784,8 +10791,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "686520"
+      "mirrors": []
     },
     {
       "title": "Snake Pass (2017)",
@@ -10806,8 +10812,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "544330"
+      "mirrors": []
     },
     {
       "title": "Candle (2016)",
@@ -10850,8 +10855,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "255390"
+      "mirrors": []
     },
     {
       "title": "Hard West (2015)",
@@ -10872,8 +10876,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "307670"
+      "mirrors": []
     },
     {
       "title": "The Book of Unwritten Tales 2 (2015)",
@@ -10916,8 +10919,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "417290"
+      "mirrors": []
     },
     {
       "title": "TSIOQUE (2018)",
@@ -10938,8 +10940,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "393190"
+      "mirrors": []
     },
     {
       "title": "Project Warlock (2018)",
@@ -10960,8 +10961,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "893680"
+      "mirrors": []
     },
     {
       "title": "Nelly Cootalot: The Fowl Fleet (2016)",
@@ -10982,8 +10982,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "317320"
+      "mirrors": []
     },
     {
       "title": "THE JOURNEY DOWN TRILOGY",
@@ -11069,8 +11068,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "202710"
+      "mirrors": []
     },
     {
       "title": "Darkwood (2017)",
@@ -11091,8 +11089,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "274520"
+      "mirrors": []
     },
     {
       "title": "Jotun: Valhalla Edition (2015)",
@@ -11135,8 +11132,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "538030"
+      "mirrors": []
     },
     {
       "title": "Cold Waters (2017)",
@@ -11157,8 +11153,7 @@
       "authorsHtml": "<p>Spid3rCZ</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "541210"
+      "mirrors": []
     },
     {
       "title": "Bus Driver (2007)",
@@ -11179,8 +11174,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "302080"
+      "mirrors": []
     },
     {
       "title": "Age of Empires II: HD Edition (2013)",
@@ -11222,8 +11216,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "80"
+      "mirrors": []
     },
     {
       "title": "Heavy Rain",
@@ -11244,8 +11237,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "960910"
+      "mirrors": []
     },
     {
       "title": "Empyrion - Galactic Survival (2015)",
@@ -11288,8 +11280,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "311340"
+      "mirrors": []
     },
     {
       "title": "ChromaGun (2016)",
@@ -11310,8 +11301,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "408650"
+      "mirrors": []
     },
     {
       "title": "Hexcells Infinite (2014)",
@@ -11375,8 +11365,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "217200"
+      "mirrors": []
     },
     {
       "title": "XCOM 2",
@@ -11419,8 +11408,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "593380"
+      "mirrors": []
     },
     {
       "title": "Destroy All Humans - Clone Carnage",
@@ -11463,8 +11451,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "882100"
+      "mirrors": []
     },
     {
       "title": "Gruntz",
@@ -11528,8 +11515,7 @@
       "authorsHtml": "<p>Bezdus</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "7660"
+      "mirrors": []
     },
     {
       "title": "X-COM Terror from the Deep",
@@ -11703,8 +11689,7 @@
       "authorsHtml": "<p>Petr Cejpek</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1523650"
+      "mirrors": []
     },
     {
       "title": "Max Payne 3",
@@ -11725,8 +11710,7 @@
       "authorsHtml": "<p>Sygfrost</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "204100"
+      "mirrors": []
     },
     {
       "title": "Northmark: Hour of the Wolf (2014)",
@@ -11769,8 +11753,7 @@
       "authorsHtml": "<p>Point&Click team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "5230710"
+      "mirrors": []
     },
     {
       "title": "Return to Monkey Island (2022)",
@@ -11814,7 +11797,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "32360"
+      "steamAppId": "637670"
     },
     {
       "title": "Indiana Jones and the Fate of Atlantis (1992)",
@@ -11941,8 +11924,7 @@
       "authorsHtml": "<p>Point&Click team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1417950"
+      "mirrors": []
     },
     {
       "title": "The Dig (1995)",
@@ -12007,8 +11989,7 @@
       "authorsHtml": "<p>Point&Click team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "32340"
+      "mirrors": []
     },
     {
       "title": "Beneath a Steel Sky (1994)",
@@ -12073,8 +12054,7 @@
       "authorsHtml": "<p>Point&Click team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "569860"
+      "mirrors": []
     },
     {
       "title": "Monkey Island 2: Special Edition (2010)",
@@ -12095,8 +12075,7 @@
       "authorsHtml": "<p>Point&Click team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "32460"
+      "mirrors": []
     },
     {
       "title": "Sam & Max Hit the Road (1993)",
@@ -12203,8 +12182,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "9480"
+      "mirrors": []
     },
     {
       "title": "Thief Gold (1998)",
@@ -12225,8 +12203,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "239160"
+      "mirrors": []
     },
     {
       "title": "Furi",
@@ -12357,8 +12334,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1799820"
+      "mirrors": []
     },
     {
       "title": "Daydream Mosaics 1",
@@ -12400,8 +12376,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "503860"
+      "mirrors": []
     },
     {
       "title": "Lightmatter",
@@ -12422,8 +12397,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "994140"
+      "mirrors": []
     },
     {
       "title": "Relicta",
@@ -12444,8 +12418,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "941570"
+      "mirrors": []
     },
     {
       "title": "Banished",
@@ -12488,8 +12461,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "794960"
+      "mirrors": []
     },
     {
       "title": "Flashback (2013)",
@@ -12554,8 +12526,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "221810"
+      "mirrors": []
     },
     {
       "title": "Lost Chronicles of Zerzura",
@@ -12576,8 +12547,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "308330"
+      "mirrors": []
     },
     {
       "title": "Murdered: Soul Suspect",
@@ -12706,8 +12676,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "288160"
+      "mirrors": []
     },
     {
       "title": "Hitman: Absolution",
@@ -12728,8 +12697,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "203140"
+      "mirrors": []
     },
     {
       "title": "Dreamfall Chapters: The Final Cut",
@@ -12750,8 +12718,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "237850"
+      "mirrors": []
     },
     {
       "title": "L.A. Noire",
@@ -12838,8 +12805,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "11040"
+      "mirrors": []
     },
     {
       "title": "Echo",
@@ -12881,8 +12847,7 @@
       "authorsHtml": "<p>KriS</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1538570"
+      "mirrors": []
     },
     {
       "title": "A New Beginning - Final Cut",
@@ -12946,8 +12911,7 @@
       "authorsHtml": "<p>KriS</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "313120"
+      "mirrors": []
     },
     {
       "title": "Jurassic World Evolution",
@@ -13012,8 +12976,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "253110"
+      "mirrors": []
     },
     {
       "title": "Downfall: Redux",
@@ -13056,8 +13019,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "351100"
+      "mirrors": []
     },
     {
       "title": "The Forgotten Land",
@@ -13079,7 +13041,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1099460"
+      "steamAppId": "685990"
     },
     {
       "title": "Warsaw",
@@ -13121,8 +13083,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "304430"
+      "mirrors": []
     },
     {
       "title": "Last Resort Island",
@@ -13143,8 +13104,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "820910"
+      "mirrors": []
     },
     {
       "title": "A Way Out",
@@ -13165,8 +13125,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1222700"
+      "mirrors": []
     },
     {
       "title": "Pilot Brothers 3",
@@ -13208,8 +13167,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "336770"
+      "mirrors": []
     },
     {
       "title": "Pilot Brothers 1",
@@ -13251,8 +13209,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "320540"
+      "mirrors": []
     },
     {
       "title": "Zombie Solitaire 2 - Chapter 3",
@@ -13295,8 +13252,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "623170"
+      "mirrors": []
     },
     {
       "title": "Ironcast",
@@ -13317,8 +13273,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "327670"
+      "mirrors": []
     },
     {
       "title": "Woolfe: The Red Hood Diaries",
@@ -13339,8 +13294,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "281940"
+      "mirrors": []
     },
     {
       "title": "Tropico 3",
@@ -13361,8 +13315,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "23490"
+      "mirrors": []
     },
     {
       "title": "Door Kickers",
@@ -13447,7 +13400,8 @@
       "authorsHtml": "<p>Sumilek86</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "375910"
     },
     {
       "title": "Corsair: Conquest at Sea",
@@ -13489,8 +13443,7 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3595230"
+      "mirrors": []
     },
     {
       "title": "BioShock 2 - REMASTERED",
@@ -13511,8 +13464,7 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "8850"
+      "mirrors": []
     },
     {
       "title": "BioShock 2",
@@ -13533,7 +13485,8 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "8850"
     },
     {
       "title": "Call of Duty: Black Ops",
@@ -13575,7 +13528,8 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "21980"
     },
     {
       "title": "Call of Juarez",
@@ -13618,8 +13572,7 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "21670"
+      "mirrors": []
     },
     {
       "title": "F.E.A.R. 2 - DLC Reborn",
@@ -13640,8 +13593,7 @@
       "authorsHtml": "<p>Ctihy</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "16465"
+      "mirrors": []
     },
     {
       "title": "F.E.A.R. 3",
@@ -13900,7 +13852,8 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1115780"
     },
     {
       "title": "Beyond Divinity",
@@ -13943,8 +13896,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "214170"
+      "mirrors": []
     },
     {
       "title": "Legends of Eisenwald",
@@ -13965,8 +13917,7 @@
       "authorsHtml": "<p>COTT</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "246760"
+      "mirrors": []
     },
     {
       "title": "Deathloop",
@@ -14008,7 +13959,8 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "288060"
     },
     {
       "title": "Goetia",
@@ -14029,8 +13981,7 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "421740"
+      "mirrors": []
     },
     {
       "title": "Frederic: Evil Strikes Back",
@@ -14095,8 +14046,7 @@
       "authorsHtml": "<p>Lost And Found</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "730820"
+      "mirrors": []
     },
     {
       "title": "System Shock 2",
@@ -14160,8 +14110,7 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1662480"
+      "mirrors": []
     },
     {
       "title": "Distrust",
@@ -14224,8 +14173,7 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "242530"
+      "mirrors": []
     },
     {
       "title": "Gas Guzzlers Extreme",
@@ -14289,8 +14237,7 @@
       "authorsHtml": "<p>Kwej</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "331510"
+      "mirrors": []
     },
     {
       "title": "House Flipper 2",
@@ -14311,8 +14258,7 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1190970"
+      "mirrors": []
     },
     {
       "title": "The Mobius Machine",
@@ -14419,8 +14365,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1127970"
+      "mirrors": []
     },
     {
       "title": "OPENXCOM - COMMENDATIONS 3.3",
@@ -14526,8 +14471,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "864540"
+      "mirrors": []
     },
     {
       "title": "Software Inc.",
@@ -14548,7 +14492,8 @@
       "authorsHtml": "<p>MaFeJP</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "362620"
     },
     {
       "title": "Eastshade",
@@ -14633,7 +14578,8 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "572430"
     },
     {
       "title": "The Callisto Protocol",
@@ -14654,8 +14600,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1544020"
+      "mirrors": []
     },
     {
       "title": "They Always Run",
@@ -14676,8 +14621,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1585440"
+      "mirrors": []
     },
     {
       "title": "Yonder: The Cloud Catcher Chronicles",
@@ -14698,8 +14642,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "580200"
+      "mirrors": []
     },
     {
       "title": "Huntdown",
@@ -14720,7 +14663,8 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "598550"
     },
     {
       "title": "Zombotron",
@@ -14741,8 +14685,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "664830"
+      "mirrors": []
     },
     {
       "title": "Valfaris",
@@ -14870,8 +14813,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "435530"
+      "mirrors": []
     },
     {
       "title": "Party Hard",
@@ -14935,7 +14877,8 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "428750"
     },
     {
       "title": "Volume",
@@ -15083,8 +15026,7 @@
       "authorsHtml": "<p>GWynter</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "557340"
+      "mirrors": []
     },
     {
       "title": "Q.U.B.E. 2",
@@ -15105,8 +15047,7 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "359100"
+      "mirrors": []
     },
     {
       "title": "Magnetic Cage Closed",
@@ -15127,7 +15068,8 @@
       "authorsHtml": "<p>siSINka</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "344410"
     },
     {
       "title": "Divinity: Original Sin 2 Definitive Edition",
@@ -15191,7 +15133,8 @@
       "authorsHtml": "<p>Lukyn92</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1611430"
     },
     {
       "title": "MADiSON",
@@ -15298,7 +15241,8 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1449690"
     },
     {
       "title": "The Walking Dead: The Final Season",
@@ -15471,7 +15415,8 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "1180660"
     },
     {
       "title": "Tales from the Borderlands",
@@ -15492,8 +15437,7 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "330830"
+      "mirrors": []
     },
     {
       "title": "Game of Thrones",
@@ -15557,8 +15501,7 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "936790"
+      "mirrors": []
     },
     {
       "title": "Life is Strange 2",
@@ -15686,7 +15629,8 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "225080"
     },
     {
       "title": "Middle-earth: Shadow of Mordor",
@@ -15728,8 +15672,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "356190"
+      "mirrors": []
     },
     {
       "title": "Lara Croft Go",
@@ -15772,7 +15715,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "996580"
     },
     {
       "title": "Drug Dealer Simulator",
@@ -15815,7 +15759,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "367500"
     },
     {
       "title": "State Of Decay",
@@ -15923,8 +15868,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "391220"
+      "mirrors": []
     },
     {
       "title": "A Stroke of Fate: Operation Bunker",
@@ -16033,8 +15977,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "358870"
+      "mirrors": []
     },
     {
       "title": "Dead Synchronicity: Tomorrow Comes Today",
@@ -16099,8 +16042,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2769570"
+      "mirrors": []
     },
     {
       "title": "Firewatch",
@@ -16121,7 +16063,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "383870"
     },
     {
       "title": "Yesterday Origins",
@@ -16185,7 +16128,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "403390"
     },
     {
       "title": "Call of Juarez Gunslinger",
@@ -16332,8 +16276,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2818420"
+      "mirrors": []
     },
     {
       "title": "Normality",
@@ -16396,8 +16339,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "430410"
+      "mirrors": []
     },
     {
       "title": "The Whispered World Special Edition",
@@ -16418,7 +16360,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "268540"
     },
     {
       "title": "Randal's Monday",
@@ -16503,8 +16446,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1227530"
+      "mirrors": []
     },
     {
       "title": "1954 Alcatraz",
@@ -16546,7 +16488,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "264520"
     },
     {
       "title": "Sleeping Dogs DE",
@@ -16567,7 +16510,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "202170"
     },
     {
       "title": "Evil Within 2",
@@ -16588,8 +16532,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "601430"
+      "mirrors": []
     },
     {
       "title": "Cognition: An Erica Reed Thriller",
@@ -16632,8 +16575,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "374320"
+      "mirrors": []
     },
     {
       "title": "Kingdom Hearts 3",
@@ -16675,8 +16617,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "719040"
+      "mirrors": []
     },
     {
       "title": "Deponia The Complete Journey",
@@ -16760,7 +16701,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "220740"
     },
     {
       "title": "Captain Morgane and the Golden Turtle",
@@ -16781,8 +16723,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "264320"
+      "mirrors": []
     },
     {
       "title": "The Dark Eye: Chains of Satinav",
@@ -16952,7 +16893,8 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "287630"
     },
     {
       "title": "Dracula 4 + 5  Special Steam Edition",
@@ -16973,7 +16915,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "279560"
     },
     {
       "title": "Dracula 5: The Blood Legacy",
@@ -17036,7 +16979,8 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "18480"
     },
     {
       "title": "The Rockin' Dead",
@@ -17122,7 +17066,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "34800"
+      "steamAppId": "2410750"
     },
     {
       "title": "Art of Murder 3: Cards of the Destiny",
@@ -17275,9 +17219,9 @@
       "steamAppId": "750920"
     },
     {
-      "title": "Graveyard Keeper 2 CZ",
+      "title": "ASKA",
       "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/graveyard-keeper-2-1",
+      "studioUrl": "https://lokalizace.net/localizations/aska",
       "language": "Čeština",
       "hasText": true,
       "hasVoice": false,
@@ -17287,14 +17231,13 @@
       "hasNeuralText": false,
       "version": null,
       "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/graveyard-keeper-2-1",
+      "pageUrl": "https://lokalizace.net/localizations/aska",
       "howToInstallHtml": null,
       "changelogHtml": null,
       "authorsHtml": "<p>SK/CZECH preklady</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "4358690"
+      "mirrors": []
     },
     {
       "title": "Fears to Fathom: Scratch Creek",
@@ -17315,7 +17258,8 @@
       "authorsHtml": "<p>Spyker Tým</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": []
+      "mirrors": [],
+      "steamAppId": "4121170"
     },
     {
       "title": "Call of Duty®: Infinite Warfare",
@@ -17336,8 +17280,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "292730"
+      "mirrors": []
     },
     {
       "title": "Call of Duty®: Modern Warfare® Remastered (Singleplayer)",
@@ -17442,8 +17385,7 @@
       "authorsHtml": "<p>Petr Cejpek</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "973760"
+      "mirrors": []
     },
     {
       "title": "Persona 3 Reload",
@@ -17464,8 +17406,7 @@
       "authorsHtml": "<p>Fritzovy překlady</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2161700"
+      "mirrors": []
     },
     {
       "title": "Monster Hunter Wilds",
@@ -17486,8 +17427,7 @@
       "authorsHtml": "<p>Lokalizace.Net</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2246340"
+      "mirrors": []
     },
     {
       "title": "Bloodborn",
@@ -17529,8 +17469,7 @@
       "authorsHtml": "<p>Itenko14s Team</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "5603910"
+      "mirrors": []
     },
     {
       "title": "Alien Incident",
@@ -17593,8 +17532,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "384910"
+      "mirrors": []
     },
     {
       "title": "Sword Art Online Re: Hollow Fragment",
@@ -17678,8 +17616,7 @@
       "authorsHtml": "<p>Zhilian</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "209000"
+      "mirrors": []
     },
     {
       "title": "Dino Crisis 2 (CZ TITULKY)",
@@ -17700,8 +17637,7 @@
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "4249140"
+      "mirrors": []
     },
     {
       "title": "Final Fantasy II PR",
@@ -17806,8 +17742,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "5044390"
+      "mirrors": []
     },
     {
       "title": "Borderlands GOTY Enhanced",
@@ -17849,8 +17784,7 @@
       "authorsHtml": "<p>VocalSync Studios</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "4929450"
+      "mirrors": []
     },
     {
       "title": "Five Nights at Freddy's: Help Wanted 2",
@@ -17871,8 +17805,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2287520"
+      "mirrors": []
     },
     {
       "title": "Baldi's Basics Classic Remastered",
@@ -17893,8 +17826,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1712830"
+      "mirrors": []
     },
     {
       "title": "Assassin's Creed II - Titulky & Dabing",
@@ -17999,8 +17931,7 @@
       "authorsHtml": "<p>GamerView Translations</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2262770"
+      "mirrors": []
     },
     {
       "title": "Fable (2027)",
@@ -18063,8 +17994,7 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2428980"
+      "mirrors": []
     },
     {
       "title": "Five Nights at Freddy's: Secret of the Mimic",
@@ -18085,8 +18015,7 @@
       "authorsHtml": "<p>Pět nocí na překladu</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2215390"
+      "mirrors": []
     },
     {
       "title": "Battlefield 6",
@@ -18128,8 +18057,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3209810"
+      "mirrors": []
     },
     {
       "title": "FF7 Rebirth Demo PC & XBOX",
@@ -18192,8 +18120,7 @@
       "authorsHtml": "<p>HAVELU Translation</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1658040"
+      "mirrors": []
     },
     {
       "title": "Final Fantasy 16 DEMO PC & XBOX",
@@ -18278,8 +18205,7 @@
       "authorsHtml": "<p>Pět nocí na překladu</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1924720"
+      "mirrors": []
     },
     {
       "title": "Deltarune",
@@ -18321,8 +18247,7 @@
       "authorsHtml": "<p>DarbyCzech</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "3048060"
+      "mirrors": []
     },
     {
       "title": "Warhammer 40K: Rogue Trader",
@@ -18385,8 +18310,7 @@
       "authorsHtml": "<p>Mikošek Dubbing</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "417860"
+      "mirrors": []
     },
     {
       "title": "Deltarune",
@@ -18512,8 +18436,7 @@
       "authorsHtml": "<p>Take of 🚀</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2378900"
+      "mirrors": []
     },
     {
       "title": "Star Trek: Resurgence",
@@ -18556,8 +18479,7 @@
       "authorsHtml": "<p>Nehbet 2022</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1608070"
+      "mirrors": []
     },
     {
       "title": "Final Fantasy VII Rebirth",
@@ -18578,8 +18500,7 @@
       "authorsHtml": "<p>Nehbet 2022</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2909400"
+      "mirrors": []
     }
   ]
 }
