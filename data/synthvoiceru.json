@@ -173,34 +173,6 @@
       "steamAppId": "379430"
     },
     {
-      "title": "Baldur's Gate 3",
-      "studio": "SynthVoiceRu",
-      "studioUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_russkaya_ozvuchka_nejrosetevoj_dublyazh_v1_0_synthvoiceru-1698229",
-      "authorsHtml": "<p>SynthVoiceRu</p>",
-      "language": "Русский",
-      "hasText": false,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralText": false,
-      "hasNeuralVoice": true,
-      "hasNeuralDub": true,
-      "version": "1.0",
-      "size": "4.00 GB",
-      "updatedAt": null,
-      "pageUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_russkaya_ozvuchka_nejrosetevoj_dublyazh_v1_0_synthvoiceru-1698229",
-      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
-      "inDevelopment": false,
-      "fileName": "SynthVoiceRu_dub.part1.rar",
-      "mirrors": [
-        {
-          "label": "Boosty (поддержать авторов)",
-          "url": "https://boosty.to/synthvoiceru/posts/8c859e3f-8384-4521-927f-46b7f397fe35",
-          "kind": "other"
-        }
-      ],
-      "steamAppId": "1086940"
-    },
-    {
       "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "studio": "SynthVoiceRu",
       "studioUrl": "https://www.playground.ru/stalker_2/file/s_t_a_l_k_e_r_2_heart_of_chornobyl_rusifikator_zvuka_nejrosetevoj_dublyazh_v0_4_synthvoiceru-1736891",
@@ -310,6 +282,34 @@
           "kind": "other"
         }
       ]
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_rusifikator_zvuka_nejrosetevoj_zakadr_v1_0_synthvoiceru-1698264",
+      "authorsHtml": "<p>SynthVoiceRu</p>",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": false,
+      "version": "1.0",
+      "size": "4.00 GB",
+      "updatedAt": null,
+      "pageUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_rusifikator_zvuka_nejrosetevoj_zakadr_v1_0_synthvoiceru-1698264",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "fileName": "SynthVoiceRu_vo.part1.rar",
+      "mirrors": [
+        {
+          "label": "Boosty (поддержать авторов)",
+          "url": "https://boosty.to/synthvoiceru/posts/8c859e3f-8384-4521-927f-46b7f397fe35",
+          "kind": "other"
+        }
+      ],
+      "steamAppId": "1086940"
     },
     {
       "steamAppId": "4078430",
