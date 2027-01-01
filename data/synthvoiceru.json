@@ -5,34 +5,6 @@
   "siteUrl": "https://boosty.to/synthvoiceru",
   "localizations": [
     {
-      "title": "Dragon's Dogma 2",
-      "studio": "SynthVoiceRu",
-      "studioUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
-      "authorsHtml": "<p>SynthVoiceRu</p>",
-      "language": "Русский",
-      "hasText": false,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralText": false,
-      "hasNeuralVoice": true,
-      "hasNeuralDub": true,
-      "version": null,
-      "size": "2.61 GB",
-      "updatedAt": null,
-      "pageUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
-      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
-      "inDevelopment": false,
-      "fileName": "SynthVoiceRu_DD2_DUB.exe",
-      "mirrors": [
-        {
-          "label": "Boosty (поддержать авторов)",
-          "url": "https://boosty.to/synthvoiceru/posts/fa5cd667-5cda-4eb3-aefd-1de0509f2da5",
-          "kind": "other"
-        }
-      ],
-      "steamAppId": "2054970"
-    },
-    {
       "title": "Kingdom Come: Deliverance 2",
       "studio": "SynthVoiceRu",
       "studioUrl": "https://www.playground.ru/kingdom_come_deliverance_2/file/kingdom_come_deliverance_2_rusifikator_zvuka_nejrosetevoj_perevod_v09_06_2025_synthvoiceru-1751616",
@@ -59,6 +31,34 @@
         }
       ],
       "steamAppId": "1771300"
+    },
+    {
+      "title": "Dragon's Dogma 2",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
+      "authorsHtml": "<p>SynthVoiceRu</p>",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": true,
+      "version": null,
+      "size": "2.61 GB",
+      "updatedAt": null,
+      "pageUrl": "https://www.playground.ru/dragons_dogma_2/file/dragons_dogma_2_russkij_nejrodublyazh_synthvoiceru_29_11_25-1739190",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "fileName": "SynthVoiceRu_DD2_DUB.exe",
+      "mirrors": [
+        {
+          "label": "Boosty (поддержать авторов)",
+          "url": "https://boosty.to/synthvoiceru/posts/fa5cd667-5cda-4eb3-aefd-1de0509f2da5",
+          "kind": "other"
+        }
+      ],
+      "steamAppId": "2054970"
     },
     {
       "title": "Grand Theft Auto 5",
@@ -115,34 +115,6 @@
         }
       ],
       "steamAppId": "1716740"
-    },
-    {
-      "title": "Baldur's Gate 3",
-      "studio": "SynthVoiceRu",
-      "studioUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_russkaya_ozvuchka_nejrosetevoj_dublyazh_v1_0_synthvoiceru-1698229",
-      "authorsHtml": "<p>SynthVoiceRu</p>",
-      "language": "Русский",
-      "hasText": false,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralText": false,
-      "hasNeuralVoice": true,
-      "hasNeuralDub": true,
-      "version": "1.0",
-      "size": "4.00 GB",
-      "updatedAt": null,
-      "pageUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_russkaya_ozvuchka_nejrosetevoj_dublyazh_v1_0_synthvoiceru-1698229",
-      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
-      "inDevelopment": false,
-      "fileName": "SynthVoiceRu_dub.part1.rar",
-      "mirrors": [
-        {
-          "label": "Boosty (поддержать авторов)",
-          "url": "https://boosty.to/synthvoiceru/posts/8c859e3f-8384-4521-927f-46b7f397fe35",
-          "kind": "other"
-        }
-      ],
-      "steamAppId": "1086940"
     },
     {
       "title": "Tainted Grail: The Fall of Avalon",
@@ -229,34 +201,6 @@
       "steamAppId": "1643320"
     },
     {
-      "title": "Clair Obscur: Expedition 33",
-      "studio": "SynthVoiceRu",
-      "studioUrl": "https://www.playground.ru/clair_obscur_expedition_33/file/clair_obscur_expedition_33_rusifikator_zvuka_nejrosetevoj_dublyazh_i_zakadrovaya_ozvuchka_synthvoiceru-1769524",
-      "authorsHtml": "<p>SynthVoiceRu</p>",
-      "language": "Русский",
-      "hasText": false,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralText": false,
-      "hasNeuralVoice": true,
-      "hasNeuralDub": true,
-      "version": null,
-      "size": "290.8 MB",
-      "updatedAt": null,
-      "pageUrl": "https://www.playground.ru/clair_obscur_expedition_33/file/clair_obscur_expedition_33_rusifikator_zvuka_nejrosetevoj_dublyazh_i_zakadrovaya_ozvuchka_synthvoiceru-1769524",
-      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
-      "inDevelopment": false,
-      "fileName": "SynthVoiceRu.zip",
-      "mirrors": [
-        {
-          "label": "Boosty (поддержать авторов)",
-          "url": "https://boosty.to/synthvoiceru/posts/4cef3aee-15ee-4072-94a9-859f6f1b4abf",
-          "kind": "other"
-        }
-      ],
-      "steamAppId": "1903340"
-    },
-    {
       "title": "Divinity: Original Sin 2 - Definitive Edition",
       "studio": "SynthVoiceRu",
       "studioUrl": "https://www.playground.ru/divinity_original_sin_2/file/divinity_original_sin_2_definitive_edition_rusifikator_zvuka_nejrosetevoj_dublyazh_v30_04_2025_synthvoiceru-1715866",
@@ -285,6 +229,34 @@
       "steamAppId": "435150"
     },
     {
+      "title": "Clair Obscur: Expedition 33",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://www.playground.ru/clair_obscur_expedition_33/file/clair_obscur_expedition_33_rusifikator_zvuka_nejrosetevoj_dublyazh_i_zakadrovaya_ozvuchka_synthvoiceru-1769524",
+      "authorsHtml": "<p>SynthVoiceRu</p>",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": true,
+      "version": null,
+      "size": "290.8 MB",
+      "updatedAt": null,
+      "pageUrl": "https://www.playground.ru/clair_obscur_expedition_33/file/clair_obscur_expedition_33_rusifikator_zvuka_nejrosetevoj_dublyazh_i_zakadrovaya_ozvuchka_synthvoiceru-1769524",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "fileName": "SynthVoiceRu.zip",
+      "mirrors": [
+        {
+          "label": "Boosty (поддержать авторов)",
+          "url": "https://boosty.to/synthvoiceru/posts/4cef3aee-15ee-4072-94a9-859f6f1b4abf",
+          "kind": "other"
+        }
+      ],
+      "steamAppId": "1903340"
+    },
+    {
       "title": "Disco Elysium",
       "studio": "SynthVoiceRu",
       "studioUrl": "https://www.playground.ru/disco_elysium/file/disco_elysium_russkaya_ozvuchka_nejrosetevoj_dublyazh_v1_0_synthvoiceru-1746064",
@@ -310,6 +282,90 @@
           "kind": "other"
         }
       ]
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_rusifikator_zvuka_nejrosetevoj_zakadr_v1_0_synthvoiceru-1698264",
+      "authorsHtml": "<p>SynthVoiceRu</p>",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralText": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": false,
+      "version": "1.0",
+      "size": "4.00 GB",
+      "updatedAt": null,
+      "pageUrl": "https://www.playground.ru/baldurs_gate_3/file/baldurs_gate_3_rusifikator_zvuka_nejrosetevoj_zakadr_v1_0_synthvoiceru-1698264",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "fileName": "SynthVoiceRu_vo.part1.rar",
+      "mirrors": [
+        {
+          "label": "Boosty (поддержать авторов)",
+          "url": "https://boosty.to/synthvoiceru/posts/8c859e3f-8384-4521-927f-46b7f397fe35",
+          "kind": "other"
+        }
+      ],
+      "steamAppId": "1086940"
+    },
+    {
+      "steamAppId": "606880",
+      "title": "Greedfall",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://boosty.to/synthvoiceru",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://boosty.to/synthvoiceru/posts/5929215e-aacc-4e16-a392-139bca4a1acd",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "mirrors": []
+    },
+    {
+      "steamAppId": "4078430",
+      "title": "STAR WARS: Galactic Racer",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://boosty.to/synthvoiceru",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://boosty.to/synthvoiceru/posts/895e0278-6834-4bf9-ad65-8c22ea9d1079",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "mirrors": []
+    },
+    {
+      "title": "GTA 6",
+      "studio": "SynthVoiceRu",
+      "studioUrl": "https://boosty.to/synthvoiceru",
+      "language": "Русский",
+      "hasText": false,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": true,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://boosty.to/synthvoiceru/posts/901a60dd-6b85-4a17-b8d0-f3baf61c4e63",
+      "howToInstallHtml": "<p>Нейроозвучка от <strong>SynthVoiceRu</strong>. Бесплатная версия — на странице PlayGround («Открыть в браузере» ниже), там же инструкция по установке. Поддержать авторов и получить официальную версию можно на их <a href=\"https://boosty.to/synthvoiceru/showcase\">Boosty</a>.</p>",
+      "inDevelopment": false,
+      "mirrors": []
     },
     {
       "steamAppId": "1174180",

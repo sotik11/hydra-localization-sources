@@ -12,9 +12,9 @@
       "language": "Русский",
       "hasVoice": true,
       "hasText": true,
-      "version": "1.14",
-      "updatedAt": "06.08.2024",
-      "requiredGameVersion": "Steam [14745831] | EGS [1.16.0.0-1.71290.0.712379] | MS Store [1.1.0.0]",
+      "version": "1.15",
+      "updatedAt": "28.12.2026",
+      "requiredGameVersion": "Любая",
       "howToInstallHtml": "<p><strong>Установка:</strong></p><p>Следуйте инструкциям инсталлятора. Установка полностью автоматическая.</p><br><p><strong>Удаление:</strong></p><p>Зайдите в директорию Install_Rus_Snd и запустите файл unins***.exe.</p>",
       "pageUrl": "https://rgmvo.ru/game/the-callisto-protocol/",
       "inDevelopment": false,
@@ -1052,7 +1052,7 @@
       ]
     },
     {
-      "steamAppId": "2229890",
+      "steamAppId": "2229870",
       "title": "Command & Conquer: Tiberian Dawn",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -1435,7 +1435,7 @@
       ]
     },
     {
-      "steamAppId": "2229890",
+      "steamAppId": "2229870",
       "title": "Command & Conquer:  Red Alert",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -2186,7 +2186,7 @@
       ]
     },
     {
-      "steamAppId": "4193760",
+      "steamAppId": "5213750",
       "title": "Shadows Of The Damned",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -2586,14 +2586,25 @@
       "studioUrl": "https://rgmvo.ru",
       "language": "Русский",
       "hasVoice": true,
-      "hasText": false,
-      "version": null,
-      "updatedAt": null,
-      "requiredGameVersion": null,
+      "hasText": true,
+      "version": "1.02",
+      "updatedAt": "24.12.2026",
+      "requiredGameVersion": "1.01",
       "howToInstallHtml": "<p><strong>Установка:</strong></p><p>Следуйте инструкциям инсталлятора. Установка полностью автоматическая.</p><br><p><strong>Удаление:</strong></p><p>Зайдите в директорию Install_Rus_Snd и запустите файл unins***.exe.</p>",
       "pageUrl": "https://rgmvo.ru/game/star-wars-jedi-knight-jedi-academy/",
-      "inDevelopment": true,
-      "mirrors": []
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/d/88LTM_PwG1OWzw",
+          "kind": "yandex"
+        },
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/file/d/1rF81sA88pEKinv8Ij3ITcBZjV2Tz8uca",
+          "kind": "google"
+        }
+      ]
     },
     {
       "steamAppId": "524220",
@@ -2708,7 +2719,7 @@
       "mirrors": []
     },
     {
-      "steamAppId": "5183150",
+      "steamAppId": "1271420",
       "title": "The Chronicles of Riddick",
       "studio": "Mechanics VoiceOver",
       "studioUrl": "https://rgmvo.ru",
@@ -2928,6 +2939,43 @@
         {
           "label": "Google Drive",
           "url": "https://drive.google.com/file/d/1irB1LJP6aQwLUcpj16qgrDmb4xUlorwp",
+          "kind": "google"
+        }
+      ]
+    },
+    {
+      "steamAppId": "32370",
+      "title": "Star Wars - Knights of the Old Republic",
+      "studio": "Mechanics VoiceOver",
+      "studioUrl": "https://rgmvo.ru",
+      "language": "Русский",
+      "hasVoice": true,
+      "hasText": true,
+      "version": "1.0",
+      "updatedAt": "25.12.2026",
+      "requiredGameVersion": "Любая",
+      "howToInstallHtml": "<p><strong>Установка:</strong></p><p>Следуйте инструкциям инсталлятора. Установка полностью автоматическая.</p><br><p><strong>Удаление:</strong></p><p>Зайдите в директорию Install_Rus_Snd и запустите файл unins***.exe.</p>",
+      "pageUrl": "https://rgmvo.ru/game/star-wars-knights-of-the-old-republic/",
+      "inDevelopment": false,
+      "mirrors": [
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/d/zzKQufl8crRDfw",
+          "kind": "yandex"
+        },
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/d/-iJPPeZAeFLh6Q",
+          "kind": "yandex"
+        },
+        {
+          "label": "Яндекс.Диск",
+          "url": "https://disk.yandex.ru/i/_8e7stE-AHZemw",
+          "kind": "yandex"
+        },
+        {
+          "label": "Google Drive",
+          "url": "https://drive.google.com/file/d/11mbVNycxjZ-aNejFzFW0YuN4I4nd5knB",
           "kind": "google"
         }
       ]
