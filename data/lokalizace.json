@@ -5,6 +5,94 @@
   "siteUrl": "https://lokalizace.net",
   "localizations": [
     {
+      "title": "Spice&Wolf VR",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/spicewolf-vr",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/spicewolf-vr",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0.0</strong></p><p>Hra je konečně plně přeložena.</p><p><strong>Nová verze 0.5</strong></p><p>Přeložena kompletně kapitola 2</p></div>",
+      "authorsHtml": "<p>MaFeJP</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "1348700"
+    },
+    {
+      "title": "Wasteland 3",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/wasteland-3",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/wasteland-3",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce. Nebo použijte CZ Manager, který češtinu do hry nainstaluje automaticky.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 2.0.1</strong></p><p>Opravili jsme přes 340 textů v základní hře i v obou rozšířeních:</p><ul><li>sjednocené názvy postav, frakcí, předmětů a dovedností,</li><li>přeložené věty, které v základní hře zůstaly anglicky,</li><li>opravené překlepy.</li></ul><p><strong>Překlad DLC je dál beta</strong>, během ledna ho dotestujeme. Když narazíte na chybu, dejte nám prosím vědět.</p></div>",
+      "authorsHtml": "<p>Lokalizace.Net</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "719040"
+    },
+    {
+      "title": "BioShock 2 - REMASTERED",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/bioshock-2-remastered",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/bioshock-2-remastered",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.01</strong></p><p>Zůstala pouze verze překladu pro GOG (na STEAMu a EPICu se změnila verze hry na LEGACY)</p></div>",
+      "authorsHtml": "<p>Ctihy</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "8850"
+    },
+    {
+      "title": "BioShock - REMASTERED",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/bioshock-remastered",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/bioshock-remastered",
+      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
+      "changelogHtml": "<div><p><strong>Nová verze 1.0</strong></p><p>Zůstala pouze verze překladu pro GOG (na STEAMu a EPICu se změnila verze hry na LEGACY)</p></div>",
+      "authorsHtml": "<p>Ctihy</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": [],
+      "steamAppId": "4029400"
+    },
+    {
       "title": "Cozy Farm Life Simulator",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/cozy-farm-life-simulator",
@@ -69,28 +157,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "489830"
-    },
-    {
-      "title": "Wasteland 3",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/wasteland-3",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/wasteland-3",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce. Nebo použijte CZ Manager, který češtinu do hry nainstaluje automaticky.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 2.0.0</strong></p><p>Přidán překlad obou rozšíření: <strong>The Battle of Steeltown</strong> a <strong>Cult of the Holy Detonation</strong>.</p><p><strong>Překlad DLC je zatím beta.</strong> Byl už nějaký čas rozdělaný a teď se nám ho podařilo dokončit. Dotestujeme ho během ledna, takže v něm ještě můžete narazit na chyby. Když nějakou najdete, dejte nám prosím vědět.</p><p>Čeština je připravená pro aktuální verzi hry na Steamu a má sjednocené názvy a termíny.</p></div>",
-      "authorsHtml": "<p>Lokalizace.Net</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "719040"
     },
     {
       "title": "Whispering Meadows",
@@ -2321,7 +2387,7 @@
       "steamAppId": "538030"
     },
     {
-      "title": "Alone in the Dark (2008) CZ DABING",
+      "title": "Alone in the Dark (2008)",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/alone-in-the-dark-2008-cz-dabing",
       "language": "Čeština",
@@ -2340,7 +2406,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "1310410"
+      "steamAppId": "259170"
     },
     {
       "title": "Highway Hunter",
@@ -7750,8 +7816,8 @@
       "version": null,
       "updatedAt": null,
       "pageUrl": "https://lokalizace.net/localizations/the-thing-remastered",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
-      "changelogHtml": "<div><p><strong>Nová verze 1.0.2</strong></p><p>Toto by mala byť už finálna aktualizácia, všetko opravené</p></div>",
+      "howToInstallHtml": null,
+      "changelogHtml": null,
       "authorsHtml": "<p>PERTIM</p>",
       "size": null,
       "inDevelopment": true,
@@ -13869,28 +13935,6 @@
       "steamAppId": "3595230"
     },
     {
-      "title": "BioShock 2 - REMASTERED",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/bioshock-2-remastered",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/bioshock-2-remastered",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>Ctihy</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "8850"
-    },
-    {
       "title": "BioShock 2",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/bioshock-2",
@@ -14065,28 +14109,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "274130"
-    },
-    {
-      "title": "BioShock - REMASTERED",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/bioshock-remastered",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/bioshock-remastered",
-      "howToInstallHtml": "<p>Stáhněte ZIP a postupujte podle návodu k instalaci na této stránce.</p>",
-      "changelogHtml": null,
-      "authorsHtml": "<p>Ctihy</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "4029400"
     },
     {
       "title": "BioShock",
@@ -16973,7 +16995,7 @@
       "size": null,
       "inDevelopment": true,
       "mirrors": [],
-      "steamAppId": "202170"
+      "steamAppId": "215220"
     },
     {
       "title": "Evil Within 2",
@@ -17169,8 +17191,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "264320"
+      "mirrors": []
     },
     {
       "title": "The Dark Eye: Chains of Satinav",
@@ -17669,6 +17690,27 @@
       "steamAppId": "750920"
     },
     {
+      "title": "Grand Theft Auto VI",
+      "studio": "Lokalizace.net",
+      "studioUrl": "https://lokalizace.net/localizations/grand-theft-auto-vi",
+      "language": "Čeština",
+      "hasText": true,
+      "hasVoice": false,
+      "hasTextures": false,
+      "hasNeuralVoice": false,
+      "hasNeuralDub": false,
+      "hasNeuralText": false,
+      "version": null,
+      "updatedAt": null,
+      "pageUrl": "https://lokalizace.net/localizations/grand-theft-auto-vi",
+      "howToInstallHtml": null,
+      "changelogHtml": null,
+      "authorsHtml": "<p>Lokalizace.Net</p>",
+      "size": null,
+      "inDevelopment": true,
+      "mirrors": []
+    },
+    {
       "title": "PowerWash Simulator 2",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/powerwash-simulator-2",
@@ -17795,8 +17837,7 @@
       "authorsHtml": "<p>ADV Dream</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1740680"
+      "mirrors": []
     },
     {
       "title": "Český Dabing🎙️do hry Bendy and tne Ink Machine",
@@ -17862,28 +17903,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "2161700"
-    },
-    {
-      "title": "Monster Hunter Wilds",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/monster-hunter-wilds",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/monster-hunter-wilds",
-      "howToInstallHtml": null,
-      "changelogHtml": null,
-      "authorsHtml": "<p>Lokalizace.Net</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2246340"
     },
     {
       "title": "Bloodborn",
@@ -18076,8 +18095,7 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1729740"
+      "mirrors": []
     },
     {
       "title": "Tavern Keeper",
@@ -18210,28 +18228,6 @@
       "steamAppId": "2287520"
     },
     {
-      "title": "Baldi's Basics Classic Remastered",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/baldi-s-basics-classic-remastered",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/baldi-s-basics-classic-remastered",
-      "howToInstallHtml": null,
-      "changelogHtml": null,
-      "authorsHtml": "<p>GamerView Translations</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "1712830"
-    },
-    {
       "title": "Assassin's Creed II - Titulky & Dabing",
       "studio": "Lokalizace.net",
       "studioUrl": "https://lokalizace.net/localizations/dabing-do-hry-assassin-s-creed-ii",
@@ -18271,8 +18267,7 @@
       "authorsHtml": "<p>Sleeping Unicorn Studios</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "105600"
+      "mirrors": []
     },
     {
       "title": "Crash Bandicoot N. Sane Trilogy",
@@ -18295,28 +18290,6 @@
       "inDevelopment": true,
       "mirrors": [],
       "steamAppId": "731490"
-    },
-    {
-      "title": "Five Nights at Freddy's 2",
-      "studio": "Lokalizace.net",
-      "studioUrl": "https://lokalizace.net/localizations/five-nights-at-freddy-s-2",
-      "language": "Čeština",
-      "hasText": true,
-      "hasVoice": false,
-      "hasTextures": false,
-      "hasNeuralVoice": false,
-      "hasNeuralDub": false,
-      "hasNeuralText": false,
-      "version": null,
-      "updatedAt": null,
-      "pageUrl": "https://lokalizace.net/localizations/five-nights-at-freddy-s-2",
-      "howToInstallHtml": null,
-      "changelogHtml": null,
-      "authorsHtml": "<p>GamerView Translations</p>",
-      "size": null,
-      "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "332800"
     },
     {
       "title": "Garten of Banban 2",
@@ -18381,8 +18354,7 @@
       "authorsHtml": "<p>Smile</p>",
       "size": null,
       "inDevelopment": true,
-      "mirrors": [],
-      "steamAppId": "2428980"
+      "mirrors": []
     },
     {
       "title": "Five Nights at Freddy's: Secret of the Mimic",
